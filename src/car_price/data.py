@@ -27,16 +27,22 @@ def write_json(path: Path, value: dict | list) -> None:
     path.write_text(json.dumps(value, indent=2, ensure_ascii=False, allow_nan=False), encoding="utf-8")
 
 
-def download_data(root: Path) -> Path:
-    """Download the designated public archive, extracting only its expected CSV."""
-    request = urllib.request.Request(DOWNLOAD_URL, headers={"User-Agent": "kaggle-api/1.7"})
+def fetch_dataset_csv(version: int | None = None) -> bytes:
+    """Read the expected CSV from the source dataset without storing the archive."""
+    url = DOWNLOAD_URL if version is None else f"{DOWNLOAD_URL}?datasetVersionNumber={version}"
+    request = urllib.request.Request(url, headers={"User-Agent": "kaggle-api/1.7"})
     with urllib.request.urlopen(request, timeout=90) as response:
         payload = response.read()
     try:
         with zipfile.ZipFile(io.BytesIO(payload)) as archive:
-            content = archive.read(CSV_NAME)
+            return archive.read(CSV_NAME)
     except (zipfile.BadZipFile, KeyError) as error:
         raise RuntimeError("Kaggle did not return the expected CSV. Download it manually into data/raw.") from error
+
+
+def download_data(root: Path) -> Path:
+    """Store a copy of the source CSV for a local training run."""
+    content = fetch_dataset_csv()
     path = root / "data/raw" / CSV_NAME
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(content)

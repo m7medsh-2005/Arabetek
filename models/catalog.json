@@ -1,0 +1,6644 @@
+{
+  "makes": {
+    "Alfa Romeo": {
+      "146": {
+        "rows": 2,
+        "min_year": 1996,
+        "max_year": 1996
+      },
+      "147": {
+        "rows": 2,
+        "min_year": 2001,
+        "max_year": 2009
+      },
+      "156": {
+        "rows": 3,
+        "min_year": 2002,
+        "max_year": 2015
+      },
+      "Alfa romeo": {
+        "rows": 1,
+        "min_year": 2003,
+        "max_year": 2003
+      },
+      "Giulia": {
+        "rows": 7,
+        "min_year": 2018,
+        "max_year": 2025
+      },
+      "Giulietta": {
+        "rows": 4,
+        "min_year": 2015,
+        "max_year": 2020
+      },
+      "Giulietta veloce": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      },
+      "Mito": {
+        "rows": 2,
+        "min_year": 2017,
+        "max_year": 2018
+      },
+      "Stelvio": {
+        "rows": 7,
+        "min_year": 2020,
+        "max_year": 2024
+      },
+      "Tonale": {
+        "rows": 10,
+        "min_year": 2024,
+        "max_year": 2024
+      }
+    },
+    "Aston Martin": {
+      "DBS": {
+        "rows": 1,
+        "min_year": 2020,
+        "max_year": 2020
+      },
+      "DBX": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "Other": {
+        "rows": 1,
+        "min_year": 2019,
+        "max_year": 2019
+      },
+      "Rapide S": {
+        "rows": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "Vantage": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      }
+    },
+    "Audi": {
+      "80": {
+        "rows": 1,
+        "min_year": 1994,
+        "max_year": 1994
+      },
+      "A1": {
+        "rows": 3,
+        "min_year": 2012,
+        "max_year": 2013
+      },
+      "A3": {
+        "rows": 35,
+        "min_year": 2012,
+        "max_year": 2026
+      },
+      "A4": {
+        "rows": 24,
+        "min_year": 1996,
+        "max_year": 2023
+      },
+      "A5": {
+        "rows": 16,
+        "min_year": 2010,
+        "max_year": 2025
+      },
+      "A6": {
+        "rows": 15,
+        "min_year": 2008,
+        "max_year": 2026
+      },
+      "Q2": {
+        "rows": 8,
+        "min_year": 2018,
+        "max_year": 2024
+      },
+      "Q3": {
+        "rows": 38,
+        "min_year": 2014,
+        "max_year": 2026
+      },
+      "Q4 E-Tron": {
+        "rows": 2,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "Q4 e Tron": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "Q5": {
+        "rows": 4,
+        "min_year": 2010,
+        "max_year": 2022
+      },
+      "Q7": {
+        "rows": 31,
+        "min_year": 2009,
+        "max_year": 2026
+      },
+      "Q8": {
+        "rows": 16,
+        "min_year": 2019,
+        "max_year": 2026
+      },
+      "RS Q8": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "RS5": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "S 5": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "TT": {
+        "rows": 3,
+        "min_year": 2002,
+        "max_year": 2022
+      }
+    },
+    "Avatr": {
+      "06": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "07": {
+        "rows": 3,
+        "min_year": 2025,
+        "max_year": 2026
+      },
+      "11": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "12": {
+        "rows": 11,
+        "min_year": 2023,
+        "max_year": 2026
+      }
+    },
+    "BMW": {
+      "116": {
+        "rows": 9,
+        "min_year": 2008,
+        "max_year": 2014
+      },
+      "116i": {
+        "rows": 4,
+        "min_year": 2006,
+        "max_year": 2012
+      },
+      "118": {
+        "rows": 15,
+        "min_year": 2013,
+        "max_year": 2026
+      },
+      "118i": {
+        "rows": 3,
+        "min_year": 2014,
+        "max_year": 2026
+      },
+      "120": {
+        "rows": 1,
+        "min_year": 2010,
+        "max_year": 2010
+      },
+      "218": {
+        "rows": 3,
+        "min_year": 2016,
+        "max_year": 2021
+      },
+      "218 i": {
+        "rows": 22,
+        "min_year": 2015,
+        "max_year": 2026
+      },
+      "218i": {
+        "rows": 8,
+        "min_year": 2016,
+        "max_year": 2023
+      },
+      "225": {
+        "rows": 1,
+        "min_year": 1999,
+        "max_year": 1999
+      },
+      "3 Series": {
+        "rows": 2,
+        "min_year": 2000,
+        "max_year": 2009
+      },
+      "316": {
+        "rows": 76,
+        "min_year": 1983,
+        "max_year": 2015
+      },
+      "316i": {
+        "rows": 26,
+        "min_year": 1994,
+        "max_year": 2016
+      },
+      "318": {
+        "rows": 94,
+        "min_year": 1981,
+        "max_year": 2019
+      },
+      "318i": {
+        "rows": 32,
+        "min_year": 1990,
+        "max_year": 2019
+      },
+      "320": {
+        "rows": 58,
+        "min_year": 1988,
+        "max_year": 2026
+      },
+      "320i": {
+        "rows": 177,
+        "min_year": 1986,
+        "max_year": 2026
+      },
+      "323": {
+        "rows": 1,
+        "min_year": 2003,
+        "max_year": 2003
+      },
+      "325": {
+        "rows": 2,
+        "min_year": 1994,
+        "max_year": 2001
+      },
+      "325i": {
+        "rows": 1,
+        "min_year": 1992,
+        "max_year": 1992
+      },
+      "328": {
+        "rows": 3,
+        "min_year": 1993,
+        "max_year": 2015
+      },
+      "330i": {
+        "rows": 12,
+        "min_year": 1993,
+        "max_year": 2024
+      },
+      "335": {
+        "rows": 3,
+        "min_year": 2010,
+        "max_year": 2016
+      },
+      "335i": {
+        "rows": 1,
+        "min_year": 2013,
+        "max_year": 2013
+      },
+      "340": {
+        "rows": 9,
+        "min_year": 2017,
+        "max_year": 2026
+      },
+      "340i": {
+        "rows": 2,
+        "min_year": 2017,
+        "max_year": 2017
+      },
+      "418": {
+        "rows": 5,
+        "min_year": 2016,
+        "max_year": 2017
+      },
+      "418i": {
+        "rows": 1,
+        "min_year": 2017,
+        "max_year": 2017
+      },
+      "420": {
+        "rows": 17,
+        "min_year": 2022,
+        "max_year": 2026
+      },
+      "420i Convertible": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "420i Gran Coupe": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "430": {
+        "rows": 2,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "440i": {
+        "rows": 2,
+        "min_year": 2025,
+        "max_year": 2026
+      },
+      "518": {
+        "rows": 1,
+        "min_year": 1980,
+        "max_year": 1980
+      },
+      "520": {
+        "rows": 109,
+        "min_year": 1990,
+        "max_year": 2026
+      },
+      "520i": {
+        "rows": 30,
+        "min_year": 2002,
+        "max_year": 2025
+      },
+      "523": {
+        "rows": 14,
+        "min_year": 1997,
+        "max_year": 2011
+      },
+      "523i": {
+        "rows": 7,
+        "min_year": 1997,
+        "max_year": 2008
+      },
+      "525": {
+        "rows": 20,
+        "min_year": 1989,
+        "max_year": 2010
+      },
+      "525i": {
+        "rows": 7,
+        "min_year": 2000,
+        "max_year": 2010
+      },
+      "528": {
+        "rows": 10,
+        "min_year": 1988,
+        "max_year": 2015
+      },
+      "528i": {
+        "rows": 1,
+        "min_year": 1997,
+        "max_year": 1997
+      },
+      "530": {
+        "rows": 13,
+        "min_year": 2005,
+        "max_year": 2023
+      },
+      "530i": {
+        "rows": 3,
+        "min_year": 2018,
+        "max_year": 2019
+      },
+      "535": {
+        "rows": 1,
+        "min_year": 2011,
+        "max_year": 2011
+      },
+      "535i": {
+        "rows": 1,
+        "min_year": 2013,
+        "max_year": 2013
+      },
+      "540": {
+        "rows": 1,
+        "min_year": 2010,
+        "max_year": 2010
+      },
+      "630": {
+        "rows": 1,
+        "min_year": 2005,
+        "max_year": 2005
+      },
+      "633": {
+        "rows": 1,
+        "min_year": 1978,
+        "max_year": 1978
+      },
+      "640": {
+        "rows": 2,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "640i": {
+        "rows": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "730": {
+        "rows": 3,
+        "min_year": 1993,
+        "max_year": 2021
+      },
+      "730Li": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      },
+      "740": {
+        "rows": 16,
+        "min_year": 2007,
+        "max_year": 2025
+      },
+      "740Li": {
+        "rows": 3,
+        "min_year": 2009,
+        "max_year": 2018
+      },
+      "740i": {
+        "rows": 2,
+        "min_year": 2017,
+        "max_year": 2019
+      },
+      "750": {
+        "rows": 7,
+        "min_year": 2009,
+        "max_year": 2017
+      },
+      "750Li": {
+        "rows": 1,
+        "min_year": 2009,
+        "max_year": 2009
+      },
+      "760": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "760i": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "840i": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "850": {
+        "rows": 4,
+        "min_year": 2020,
+        "max_year": 2020
+      },
+      "Gran Coupe": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "I3": {
+        "rows": 11,
+        "min_year": 1990,
+        "max_year": 2024
+      },
+      "I4": {
+        "rows": 2,
+        "min_year": 2023,
+        "max_year": 2024
+      },
+      "I5": {
+        "rows": 7,
+        "min_year": 2024,
+        "max_year": 2025
+      },
+      "I7": {
+        "rows": 6,
+        "min_year": 2023,
+        "max_year": 2024
+      },
+      "IX": {
+        "rows": 6,
+        "min_year": 2018,
+        "max_year": 2025
+      },
+      "IX1": {
+        "rows": 4,
+        "min_year": 2012,
+        "max_year": 2025
+      },
+      "IX2": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "IX3": {
+        "rows": 4,
+        "min_year": 2024,
+        "max_year": 2025
+      },
+      "IX40": {
+        "rows": 1,
+        "min_year": 2017,
+        "max_year": 2017
+      },
+      "IX50": {
+        "rows": 2,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "M235i": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "M240i": {
+        "rows": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "M3": {
+        "rows": 7,
+        "min_year": 2016,
+        "max_year": 2026
+      },
+      "M4": {
+        "rows": 7,
+        "min_year": 2023,
+        "max_year": 2024
+      },
+      "M5": {
+        "rows": 2,
+        "min_year": 2025,
+        "max_year": 2026
+      },
+      "M8": {
+        "rows": 1,
+        "min_year": 2020,
+        "max_year": 2020
+      },
+      "M850": {
+        "rows": 2,
+        "min_year": 2020,
+        "max_year": 2021
+      },
+      "M850i": {
+        "rows": 2,
+        "min_year": 2020,
+        "max_year": 2021
+      },
+      "Other": {
+        "rows": 2,
+        "min_year": 1989,
+        "max_year": 2021
+      },
+      "X1": {
+        "rows": 117,
+        "min_year": 2011,
+        "max_year": 2026
+      },
+      "X2": {
+        "rows": 34,
+        "min_year": 2019,
+        "max_year": 2026
+      },
+      "X3": {
+        "rows": 136,
+        "min_year": 2006,
+        "max_year": 2026
+      },
+      "X3 M": {
+        "rows": 6,
+        "min_year": 2012,
+        "max_year": 2024
+      },
+      "X4": {
+        "rows": 27,
+        "min_year": 2016,
+        "max_year": 2025
+      },
+      "X4M": {
+        "rows": 9,
+        "min_year": 2016,
+        "max_year": 2024
+      },
+      "X5": {
+        "rows": 93,
+        "min_year": 2001,
+        "max_year": 2025
+      },
+      "X5 M": {
+        "rows": 14,
+        "min_year": 2015,
+        "max_year": 2025
+      },
+      "X6": {
+        "rows": 71,
+        "min_year": 2009,
+        "max_year": 2026
+      },
+      "X6 M": {
+        "rows": 24,
+        "min_year": 2016,
+        "max_year": 2025
+      },
+      "X7": {
+        "rows": 8,
+        "min_year": 2020,
+        "max_year": 2025
+      },
+      "X7 M60i": {
+        "rows": 5,
+        "min_year": 2020,
+        "max_year": 2025
+      },
+      "XM": {
+        "rows": 1,
+        "min_year": 2019,
+        "max_year": 2019
+      },
+      "Z4": {
+        "rows": 8,
+        "min_year": 2006,
+        "max_year": 2022
+      },
+      "i3": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "i3 sedan": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "i4": {
+        "rows": 2,
+        "min_year": 2024,
+        "max_year": 2025
+      },
+      "i5": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "i7": {
+        "rows": 5,
+        "min_year": 2023,
+        "max_year": 2024
+      },
+      "iX": {
+        "rows": 3,
+        "min_year": 2022,
+        "max_year": 2024
+      },
+      "iX1": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "iX3": {
+        "rows": 4,
+        "min_year": 2014,
+        "max_year": 2024
+      }
+    },
+    "BYD": {
+      "Dolphin": {
+        "rows": 2,
+        "min_year": 2025,
+        "max_year": 2027
+      },
+      "F0": {
+        "rows": 8,
+        "min_year": 2010,
+        "max_year": 2015
+      },
+      "F3": {
+        "rows": 152,
+        "min_year": 2008,
+        "max_year": 2025
+      },
+      "F3R": {
+        "rows": 1,
+        "min_year": 2007,
+        "max_year": 2007
+      },
+      "Flyer": {
+        "rows": 9,
+        "min_year": 2006,
+        "max_year": 2007
+      },
+      "Han": {
+        "rows": 2,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "L3": {
+        "rows": 24,
+        "min_year": 2014,
+        "max_year": 2023
+      },
+      "Leopard 5": {
+        "rows": 3,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "Leopard5": {
+        "rows": 2,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "QIN": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "S5": {
+        "rows": 1,
+        "min_year": 2020,
+        "max_year": 2020
+      },
+      "Seagull": {
+        "rows": 2,
+        "min_year": 2024,
+        "max_year": 2025
+      },
+      "Sealion 6": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "Song L": {
+        "rows": 18,
+        "min_year": 2024,
+        "max_year": 2025
+      },
+      "Song Plus": {
+        "rows": 6,
+        "min_year": 2024,
+        "max_year": 2026
+      },
+      "Tang L": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "Yuan": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      }
+    },
+    "Baic": {
+      "A1": {
+        "rows": 1,
+        "min_year": 2018,
+        "max_year": 2018
+      },
+      "BJ30": {
+        "rows": 4,
+        "min_year": 2025,
+        "max_year": 2026
+      },
+      "U5 Plus": {
+        "rows": 6,
+        "min_year": 2025,
+        "max_year": 2026
+      },
+      "X3": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "X55": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "X7": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      }
+    },
+    "Bentley": {
+      "Bentayga": {
+        "rows": 3,
+        "min_year": 2019,
+        "max_year": 2022
+      },
+      "Bentiaga": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "Continental GT": {
+        "rows": 1,
+        "min_year": 2019,
+        "max_year": 2019
+      },
+      "Flying Spur": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      }
+    },
+    "Bestune": {
+      "T33": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "T55": {
+        "rows": 2,
+        "min_year": 2022,
+        "max_year": 2025
+      },
+      "T77": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      }
+    },
+    "Brilliance": {
+      "Cross": {
+        "rows": 1,
+        "min_year": 2010,
+        "max_year": 2010
+      },
+      "FRV": {
+        "rows": 21,
+        "min_year": 2009,
+        "max_year": 2015
+      },
+      "FRV Cross": {
+        "rows": 11,
+        "min_year": 2013,
+        "max_year": 2015
+      },
+      "FSV": {
+        "rows": 23,
+        "min_year": 2010,
+        "max_year": 2015
+      },
+      "Galena": {
+        "rows": 30,
+        "min_year": 2006,
+        "max_year": 2012
+      },
+      "H 530": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "Splendor": {
+        "rows": 5,
+        "min_year": 2008,
+        "max_year": 2011
+      },
+      "V3": {
+        "rows": 1,
+        "min_year": 2018,
+        "max_year": 2018
+      },
+      "V5": {
+        "rows": 5,
+        "min_year": 2013,
+        "max_year": 2015
+      },
+      "V6": {
+        "rows": 5,
+        "min_year": 2019,
+        "max_year": 2021
+      }
+    },
+    "Buick": {
+      "Apollo": {
+        "rows": 1,
+        "min_year": 1980,
+        "max_year": 1980
+      },
+      "Park Avenue": {
+        "rows": 2,
+        "min_year": 1979,
+        "max_year": 1993
+      },
+      "Skylark": {
+        "rows": 1,
+        "min_year": 1981,
+        "max_year": 1981
+      }
+    },
+    "Cadillac": {
+      "Escalade": {
+        "rows": 12,
+        "min_year": 2005,
+        "max_year": 2026
+      },
+      "Lyriq": {
+        "rows": 4,
+        "min_year": 2024,
+        "max_year": 2024
+      }
+    },
+    "Chana": {
+      "Benni": {
+        "rows": 8,
+        "min_year": 2008,
+        "max_year": 2015
+      },
+      "Other": {
+        "rows": 2,
+        "min_year": 2006,
+        "max_year": 2008
+      }
+    },
+    "Changan": {
+      "Alsvin": {
+        "rows": 4,
+        "min_year": 2021,
+        "max_year": 2022
+      },
+      "Benni": {
+        "rows": 6,
+        "min_year": 2013,
+        "max_year": 2017
+      },
+      "Benni Mini": {
+        "rows": 8,
+        "min_year": 2014,
+        "max_year": 2017
+      },
+      "Benni mini": {
+        "rows": 8,
+        "min_year": 2015,
+        "max_year": 2016
+      },
+      "CS15": {
+        "rows": 8,
+        "min_year": 2021,
+        "max_year": 2022
+      },
+      "CS35": {
+        "rows": 2,
+        "min_year": 2016,
+        "max_year": 2022
+      },
+      "CS35 PLUS": {
+        "rows": 2,
+        "min_year": 2022,
+        "max_year": 2024
+      },
+      "CS55": {
+        "rows": 5,
+        "min_year": 2022,
+        "max_year": 2026
+      },
+      "CS55-Plus": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "EADO": {
+        "rows": 2,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "UNI-T": {
+        "rows": 5,
+        "min_year": 2024,
+        "max_year": 2025
+      },
+      "UNI-V": {
+        "rows": 2,
+        "min_year": 2022,
+        "max_year": 2026
+      },
+      "V7": {
+        "rows": 4,
+        "min_year": 2016,
+        "max_year": 2017
+      },
+      "X5 Plus": {
+        "rows": 2,
+        "min_year": 2025,
+        "max_year": 2025
+      }
+    },
+    "Changhe": {
+      "Ideal": {
+        "rows": 7,
+        "min_year": 2007,
+        "max_year": 2016
+      },
+      "M50s": {
+        "rows": 3,
+        "min_year": 2011,
+        "max_year": 2018
+      },
+      "Super Panda": {
+        "rows": 4,
+        "min_year": 2008,
+        "max_year": 2018
+      }
+    },
+    "Chery": {
+      "A11": {
+        "rows": 27,
+        "min_year": 2005,
+        "max_year": 2009
+      },
+      "A15": {
+        "rows": 7,
+        "min_year": 2004,
+        "max_year": 2011
+      },
+      "A3": {
+        "rows": 2,
+        "min_year": 2010,
+        "max_year": 2017
+      },
+      "A5": {
+        "rows": 6,
+        "min_year": 2007,
+        "max_year": 2026
+      },
+      "Arrizo 5": {
+        "rows": 164,
+        "min_year": 2008,
+        "max_year": 2026
+      },
+      "E5": {
+        "rows": 2,
+        "min_year": 2007,
+        "max_year": 2008
+      },
+      "EQ7": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "Envy": {
+        "rows": 43,
+        "min_year": 2013,
+        "max_year": 2019
+      },
+      "Other": {
+        "rows": 4,
+        "min_year": 2006,
+        "max_year": 2008
+      },
+      "QQ": {
+        "rows": 12,
+        "min_year": 2004,
+        "max_year": 2009
+      },
+      "Tiggo": {
+        "rows": 65,
+        "min_year": 2009,
+        "max_year": 2026
+      },
+      "Tiggo 3": {
+        "rows": 107,
+        "min_year": 2009,
+        "max_year": 2024
+      },
+      "Tiggo 4": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "Tiggo 4 PRO": {
+        "rows": 7,
+        "min_year": 2019,
+        "max_year": 2025
+      },
+      "Tiggo 4 Pro": {
+        "rows": 14,
+        "min_year": 2024,
+        "max_year": 2026
+      },
+      "Tiggo 5": {
+        "rows": 1,
+        "min_year": 2008,
+        "max_year": 2008
+      },
+      "Tiggo 7": {
+        "rows": 102,
+        "min_year": 2019,
+        "max_year": 2026
+      },
+      "Tiggo 7 Pro": {
+        "rows": 11,
+        "min_year": 2022,
+        "max_year": 2025
+      },
+      "Tiggo 7 pro": {
+        "rows": 12,
+        "min_year": 2022,
+        "max_year": 2026
+      },
+      "Tiggo 7 pro max": {
+        "rows": 4,
+        "min_year": 2026,
+        "max_year": 2027
+      },
+      "Tiggo 8": {
+        "rows": 38,
+        "min_year": 2019,
+        "max_year": 2026
+      },
+      "Tiggo 8 PRO": {
+        "rows": 5,
+        "min_year": 2022,
+        "max_year": 2025
+      },
+      "Tiggo 8 Pro": {
+        "rows": 10,
+        "min_year": 2022,
+        "max_year": 2025
+      },
+      "Tiggo 8 Pro Max": {
+        "rows": 12,
+        "min_year": 2025,
+        "max_year": 2027
+      },
+      "Tiggo 9": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      }
+    },
+    "Chevrolet": {
+      "Aveo": {
+        "rows": 259,
+        "min_year": 2004,
+        "max_year": 2020
+      },
+      "Blazer": {
+        "rows": 1,
+        "min_year": 1979,
+        "max_year": 1979
+      },
+      "Bolt": {
+        "rows": 1,
+        "min_year": 2020,
+        "max_year": 2020
+      },
+      "Camaro": {
+        "rows": 8,
+        "min_year": 2023,
+        "max_year": 2024
+      },
+      "Caprice": {
+        "rows": 6,
+        "min_year": 1982,
+        "max_year": 1988
+      },
+      "Captiva": {
+        "rows": 54,
+        "min_year": 2010,
+        "max_year": 2026
+      },
+      "Captiva EV": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "Chevrolet Trax": {
+        "rows": 2,
+        "min_year": 2015,
+        "max_year": 2018
+      },
+      "Corvette": {
+        "rows": 3,
+        "min_year": 2023,
+        "max_year": 2024
+      },
+      "Cruze": {
+        "rows": 159,
+        "min_year": 1990,
+        "max_year": 2017
+      },
+      "Equinox": {
+        "rows": 7,
+        "min_year": 2018,
+        "max_year": 2019
+      },
+      "Frontera": {
+        "rows": 2,
+        "min_year": 1999,
+        "max_year": 2001
+      },
+      "Groove": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "Lanos": {
+        "rows": 310,
+        "min_year": 1999,
+        "max_year": 2020
+      },
+      "Malibu": {
+        "rows": 13,
+        "min_year": 2016,
+        "max_year": 2022
+      },
+      "N200": {
+        "rows": 11,
+        "min_year": 2010,
+        "max_year": 2021
+      },
+      "N300": {
+        "rows": 29,
+        "min_year": 2012,
+        "max_year": 2025
+      },
+      "NKR": {
+        "rows": 2,
+        "min_year": 2009,
+        "max_year": 2016
+      },
+      "Optra": {
+        "rows": 333,
+        "min_year": 1995,
+        "max_year": 2027
+      },
+      "Other": {
+        "rows": 10,
+        "min_year": 2006,
+        "max_year": 2023
+      },
+      "Pickup": {
+        "rows": 13,
+        "min_year": 1986,
+        "max_year": 2026
+      },
+      "Pickup/Dababa": {
+        "rows": 29,
+        "min_year": 1980,
+        "max_year": 2026
+      },
+      "Silverado": {
+        "rows": 3,
+        "min_year": 2021,
+        "max_year": 2024
+      },
+      "Sonic": {
+        "rows": 6,
+        "min_year": 2012,
+        "max_year": 2012
+      },
+      "Spark": {
+        "rows": 60,
+        "min_year": 2007,
+        "max_year": 2018
+      },
+      "Suburban": {
+        "rows": 1,
+        "min_year": 2017,
+        "max_year": 2017
+      },
+      "T-Series": {
+        "rows": 3,
+        "min_year": 1996,
+        "max_year": 2015
+      },
+      "TFR": {
+        "rows": 8,
+        "min_year": 2006,
+        "max_year": 2025
+      },
+      "Tahoe": {
+        "rows": 2,
+        "min_year": 2015,
+        "max_year": 2022
+      },
+      "Trailblazer": {
+        "rows": 1,
+        "min_year": 2008,
+        "max_year": 2008
+      },
+      "Trax": {
+        "rows": 3,
+        "min_year": 2015,
+        "max_year": 2018
+      },
+      "Trial Blazer": {
+        "rows": 1,
+        "min_year": 2002,
+        "max_year": 2002
+      },
+      "ssr": {
+        "rows": 1,
+        "min_year": 2002,
+        "max_year": 2002
+      }
+    },
+    "Chrysler": {
+      "300": {
+        "rows": 1,
+        "min_year": 2006,
+        "max_year": 2006
+      },
+      "300C": {
+        "rows": 1,
+        "min_year": 2013,
+        "max_year": 2013
+      },
+      "M300": {
+        "rows": 4,
+        "min_year": 1999,
+        "max_year": 1999
+      },
+      "Neon": {
+        "rows": 1,
+        "min_year": 1999,
+        "max_year": 1999
+      },
+      "PT Cruiser": {
+        "rows": 1,
+        "min_year": 2006,
+        "max_year": 2006
+      },
+      "Pacifica": {
+        "rows": 1,
+        "min_year": 2018,
+        "max_year": 2018
+      },
+      "Town & Country": {
+        "rows": 2,
+        "min_year": 2006,
+        "max_year": 2015
+      },
+      "Town and Country": {
+        "rows": 2,
+        "min_year": 2010,
+        "max_year": 2016
+      },
+      "Town and country": {
+        "rows": 1,
+        "min_year": 2005,
+        "max_year": 2005
+      },
+      "Voyager": {
+        "rows": 3,
+        "min_year": 1998,
+        "max_year": 1998
+      }
+    },
+    "Citroen": {
+      "AX": {
+        "rows": 7,
+        "min_year": 1992,
+        "max_year": 1997
+      },
+      "Berlingo": {
+        "rows": 5,
+        "min_year": 2005,
+        "max_year": 2005
+      },
+      "C Elysee": {
+        "rows": 16,
+        "min_year": 2014,
+        "max_year": 2023
+      },
+      "C-Elysee": {
+        "rows": 11,
+        "min_year": 2014,
+        "max_year": 2022
+      },
+      "C-Elysée": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      },
+      "C3": {
+        "rows": 27,
+        "min_year": 2003,
+        "max_year": 2023
+      },
+      "C3 Aircross": {
+        "rows": 21,
+        "min_year": 2019,
+        "max_year": 2027
+      },
+      "C3 Picasso": {
+        "rows": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "C4": {
+        "rows": 39,
+        "min_year": 2005,
+        "max_year": 2026
+      },
+      "C4 Grand Picasso": {
+        "rows": 14,
+        "min_year": 2008,
+        "max_year": 2020
+      },
+      "C4 Picasso": {
+        "rows": 3,
+        "min_year": 2014,
+        "max_year": 2016
+      },
+      "C4 X": {
+        "rows": 4,
+        "min_year": 2024,
+        "max_year": 2025
+      },
+      "C4X": {
+        "rows": 5,
+        "min_year": 2023,
+        "max_year": 2025
+      },
+      "C5": {
+        "rows": 29,
+        "min_year": 2013,
+        "max_year": 2026
+      },
+      "C5 Aircross": {
+        "rows": 32,
+        "min_year": 2020,
+        "max_year": 2024
+      },
+      "DS3": {
+        "rows": 3,
+        "min_year": 2012,
+        "max_year": 2013
+      },
+      "DS4": {
+        "rows": 1,
+        "min_year": 2013,
+        "max_year": 2013
+      },
+      "DS5": {
+        "rows": 1,
+        "min_year": 2014,
+        "max_year": 2014
+      },
+      "DS7": {
+        "rows": 4,
+        "min_year": 2019,
+        "max_year": 2022
+      },
+      "Jumpy": {
+        "rows": 1,
+        "min_year": 2008,
+        "max_year": 2008
+      },
+      "Picasso": {
+        "rows": 2,
+        "min_year": 2005,
+        "max_year": 2006
+      },
+      "Xsara": {
+        "rows": 14,
+        "min_year": 1999,
+        "max_year": 2004
+      },
+      "ZX": {
+        "rows": 3,
+        "min_year": 1997,
+        "max_year": 1997
+      },
+      "Zx": {
+        "rows": 1,
+        "min_year": 1996,
+        "max_year": 1996
+      }
+    },
+    "Cupra": {
+      "Formentor": {
+        "rows": 14,
+        "min_year": 2022,
+        "max_year": 2024
+      },
+      "Leon": {
+        "rows": 19,
+        "min_year": 2018,
+        "max_year": 2026
+      },
+      "Terramar": {
+        "rows": 13,
+        "min_year": 2025,
+        "max_year": 2026
+      }
+    },
+    "DFSK": {
+      "Eagel 580": {
+        "rows": 3,
+        "min_year": 2018,
+        "max_year": 2022
+      },
+      "Eagle 580": {
+        "rows": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "Eagle Pro": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "Glory": {
+        "rows": 2,
+        "min_year": 2019,
+        "max_year": 2020
+      },
+      "Glory 330": {
+        "rows": 2,
+        "min_year": 2019,
+        "max_year": 2022
+      },
+      "K01": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "Other": {
+        "rows": 1,
+        "min_year": 2010,
+        "max_year": 2010
+      }
+    },
+    "Daewoo": {
+      "Celio": {
+        "rows": 1,
+        "min_year": 1996,
+        "max_year": 1996
+      },
+      "Cielo": {
+        "rows": 3,
+        "min_year": 1995,
+        "max_year": 1996
+      },
+      "Espero": {
+        "rows": 12,
+        "min_year": 1994,
+        "max_year": 1996
+      },
+      "Juliet": {
+        "rows": 52,
+        "min_year": 1997,
+        "max_year": 2005
+      },
+      "Lacetti": {
+        "rows": 27,
+        "min_year": 2002,
+        "max_year": 2009
+      },
+      "Lanos": {
+        "rows": 262,
+        "min_year": 1996,
+        "max_year": 2014
+      },
+      "Lanos 2": {
+        "rows": 48,
+        "min_year": 2000,
+        "max_year": 2009
+      },
+      "Lanos II": {
+        "rows": 30,
+        "min_year": 1997,
+        "max_year": 2011
+      },
+      "Leganza": {
+        "rows": 34,
+        "min_year": 1999,
+        "max_year": 2006
+      },
+      "Matiz": {
+        "rows": 27,
+        "min_year": 1999,
+        "max_year": 2004
+      },
+      "Nubira": {
+        "rows": 219,
+        "min_year": 1996,
+        "max_year": 2009
+      },
+      "Nubira 1": {
+        "rows": 25,
+        "min_year": 1979,
+        "max_year": 1999
+      },
+      "Nubira 2": {
+        "rows": 91,
+        "min_year": 1999,
+        "max_year": 2009
+      },
+      "Racer": {
+        "rows": 7,
+        "min_year": 1994,
+        "max_year": 1994
+      },
+      "Zaz": {
+        "rows": 1,
+        "min_year": 2001,
+        "max_year": 2001
+      }
+    },
+    "Daihatsu": {
+      "Charade": {
+        "rows": 19,
+        "min_year": 1983,
+        "max_year": 2007
+      },
+      "Gran Max": {
+        "rows": 3,
+        "min_year": 2011,
+        "max_year": 2013
+      },
+      "Grand Terios": {
+        "rows": 3,
+        "min_year": 2010,
+        "max_year": 2015
+      },
+      "Kancil": {
+        "rows": 5,
+        "min_year": 1998,
+        "max_year": 2000
+      },
+      "Materia": {
+        "rows": 2,
+        "min_year": 2007,
+        "max_year": 2007
+      },
+      "Mira": {
+        "rows": 8,
+        "min_year": 1990,
+        "max_year": 2000
+      },
+      "Other": {
+        "rows": 2,
+        "min_year": 1981,
+        "max_year": 2016
+      },
+      "Pickup": {
+        "rows": 5,
+        "min_year": 1978,
+        "max_year": 1983
+      },
+      "Sirion": {
+        "rows": 9,
+        "min_year": 2000,
+        "max_year": 2009
+      },
+      "Terios": {
+        "rows": 64,
+        "min_year": 1999,
+        "max_year": 2016
+      },
+      "YRV": {
+        "rows": 2,
+        "min_year": 2002,
+        "max_year": 2013
+      }
+    },
+    "Deepal": {
+      "S07": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "S09": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      }
+    },
+    "Dodge": {
+      "Caravan": {
+        "rows": 1,
+        "min_year": 2013,
+        "max_year": 2013
+      },
+      "Challenger": {
+        "rows": 4,
+        "min_year": 2007,
+        "max_year": 2023
+      },
+      "Charger": {
+        "rows": 3,
+        "min_year": 2012,
+        "max_year": 2023
+      },
+      "Dart": {
+        "rows": 1,
+        "min_year": 2013,
+        "max_year": 2013
+      },
+      "Durango": {
+        "rows": 8,
+        "min_year": 2011,
+        "max_year": 2013
+      },
+      "Ram": {
+        "rows": 13,
+        "min_year": 2003,
+        "max_year": 2022
+      }
+    },
+    "Domy": {
+      "X7": {
+        "rows": 1,
+        "min_year": 2018,
+        "max_year": 2018
+      }
+    },
+    "Dongfeng": {
+      "007 REEV": {
+        "rows": 1,
+        "min_year": 2019,
+        "max_year": 2019
+      },
+      "Box": {
+        "rows": 2,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "E Pai 007": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "Huge": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      }
+    },
+    "Ds": {
+      "DS3": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      },
+      "DS5": {
+        "rows": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "DS7": {
+        "rows": 4,
+        "min_year": 2022,
+        "max_year": 2024
+      },
+      "Ds4": {
+        "rows": 2,
+        "min_year": 2023,
+        "max_year": 2023
+      }
+    },
+    "Faw": {
+      "Besturn": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "Vita": {
+        "rows": 1,
+        "min_year": 2013,
+        "max_year": 2013
+      },
+      "X40": {
+        "rows": 3,
+        "min_year": 2018,
+        "max_year": 2018
+      }
+    },
+    "Ferrari": {
+      "Roma": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      }
+    },
+    "Fiat": {
+      "1100": {
+        "rows": 2,
+        "min_year": 1951,
+        "max_year": 1984
+      },
+      "1200": {
+        "rows": 1,
+        "min_year": 2008,
+        "max_year": 2008
+      },
+      "124": {
+        "rows": 3,
+        "min_year": 1972,
+        "max_year": 1977
+      },
+      "125": {
+        "rows": 8,
+        "min_year": 1975,
+        "max_year": 1982
+      },
+      "126": {
+        "rows": 2,
+        "min_year": 1991,
+        "max_year": 1992
+      },
+      "127": {
+        "rows": 72,
+        "min_year": 1975,
+        "max_year": 1998
+      },
+      "128": {
+        "rows": 224,
+        "min_year": 1971,
+        "max_year": 2026
+      },
+      "128 Nova": {
+        "rows": 21,
+        "min_year": 1975,
+        "max_year": 2009
+      },
+      "128 nova": {
+        "rows": 28,
+        "min_year": 1976,
+        "max_year": 2007
+      },
+      "1300": {
+        "rows": 3,
+        "min_year": 1970,
+        "max_year": 2006
+      },
+      "131": {
+        "rows": 72,
+        "min_year": 1967,
+        "max_year": 2000
+      },
+      "132": {
+        "rows": 54,
+        "min_year": 1972,
+        "max_year": 1997
+      },
+      "500": {
+        "rows": 11,
+        "min_year": 2010,
+        "max_year": 2018
+      },
+      "500 X": {
+        "rows": 8,
+        "min_year": 2019,
+        "max_year": 2024
+      },
+      "500C": {
+        "rows": 3,
+        "min_year": 2019,
+        "max_year": 2020
+      },
+      "500X": {
+        "rows": 22,
+        "min_year": 2017,
+        "max_year": 2026
+      },
+      "Argenta": {
+        "rows": 1,
+        "min_year": 1985,
+        "max_year": 1985
+      },
+      "Brava": {
+        "rows": 6,
+        "min_year": 1994,
+        "max_year": 2001
+      },
+      "Bravo": {
+        "rows": 6,
+        "min_year": 2009,
+        "max_year": 2013
+      },
+      "Chenko": {
+        "rows": 1,
+        "min_year": 1999,
+        "max_year": 1999
+      },
+      "Cinquecento": {
+        "rows": 3,
+        "min_year": 1997,
+        "max_year": 1997
+      },
+      "Doblo": {
+        "rows": 4,
+        "min_year": 2018,
+        "max_year": 2022
+      },
+      "Dogan": {
+        "rows": 18,
+        "min_year": 1991,
+        "max_year": 1996
+      },
+      "Fiorino": {
+        "rows": 2,
+        "min_year": 2009,
+        "max_year": 2015
+      },
+      "Florida": {
+        "rows": 1,
+        "min_year": 2003,
+        "max_year": 2003
+      },
+      "Grand Punto": {
+        "rows": 27,
+        "min_year": 2007,
+        "max_year": 2019
+      },
+      "Linea": {
+        "rows": 3,
+        "min_year": 2008,
+        "max_year": 2016
+      },
+      "Marea": {
+        "rows": 1,
+        "min_year": 1992,
+        "max_year": 1992
+      },
+      "Nova": {
+        "rows": 1,
+        "min_year": 2001,
+        "max_year": 2001
+      },
+      "Other": {
+        "rows": 3,
+        "min_year": 1992,
+        "max_year": 2006
+      },
+      "Palio": {
+        "rows": 15,
+        "min_year": 2006,
+        "max_year": 2008
+      },
+      "Petra": {
+        "rows": 15,
+        "min_year": 2003,
+        "max_year": 2004
+      },
+      "Polonez": {
+        "rows": 19,
+        "min_year": 1979,
+        "max_year": 1991
+      },
+      "Punto": {
+        "rows": 93,
+        "min_year": 1994,
+        "max_year": 2020
+      },
+      "Punto Evo": {
+        "rows": 1,
+        "min_year": 2012,
+        "max_year": 2012
+      },
+      "Regata": {
+        "rows": 47,
+        "min_year": 1982,
+        "max_year": 1998
+      },
+      "Ritmo": {
+        "rows": 9,
+        "min_year": 1979,
+        "max_year": 1985
+      },
+      "Shahin": {
+        "rows": 132,
+        "min_year": 1979,
+        "max_year": 2010
+      },
+      "Siena": {
+        "rows": 108,
+        "min_year": 2000,
+        "max_year": 2023
+      },
+      "Tempra": {
+        "rows": 44,
+        "min_year": 1990,
+        "max_year": 2000
+      },
+      "Tipo": {
+        "rows": 200,
+        "min_year": 1994,
+        "max_year": 2025
+      },
+      "Tipo Hatchback": {
+        "rows": 6,
+        "min_year": 2020,
+        "max_year": 2022
+      },
+      "Uno": {
+        "rows": 56,
+        "min_year": 1983,
+        "max_year": 2007
+      },
+      "Zastava": {
+        "rows": 2,
+        "min_year": 1980,
+        "max_year": 1981
+      }
+    },
+    "Ford": {
+      "Aerostar": {
+        "rows": 1,
+        "min_year": 1995,
+        "max_year": 1995
+      },
+      "C-max": {
+        "rows": 1,
+        "min_year": 2018,
+        "max_year": 2018
+      },
+      "EcoSport": {
+        "rows": 7,
+        "min_year": 2016,
+        "max_year": 2020
+      },
+      "Ecosport": {
+        "rows": 9,
+        "min_year": 2015,
+        "max_year": 2022
+      },
+      "Escape": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "Escort": {
+        "rows": 23,
+        "min_year": 1988,
+        "max_year": 2000
+      },
+      "Expedition": {
+        "rows": 1,
+        "min_year": 2005,
+        "max_year": 2005
+      },
+      "Explorer": {
+        "rows": 2,
+        "min_year": 1996,
+        "max_year": 1998
+      },
+      "F150": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "Fiesta": {
+        "rows": 25,
+        "min_year": 1996,
+        "max_year": 2019
+      },
+      "Focus": {
+        "rows": 94,
+        "min_year": 2002,
+        "max_year": 2023
+      },
+      "Fusion": {
+        "rows": 16,
+        "min_year": 2015,
+        "max_year": 2019
+      },
+      "Grand C-Max": {
+        "rows": 1,
+        "min_year": 2018,
+        "max_year": 2018
+      },
+      "Kuga": {
+        "rows": 19,
+        "min_year": 2015,
+        "max_year": 2022
+      },
+      "Mondeo": {
+        "rows": 11,
+        "min_year": 1997,
+        "max_year": 1998
+      },
+      "Mustang": {
+        "rows": 7,
+        "min_year": 2013,
+        "max_year": 2025
+      },
+      "Puma": {
+        "rows": 1,
+        "min_year": 2000,
+        "max_year": 2000
+      },
+      "Ranger": {
+        "rows": 1,
+        "min_year": 2008,
+        "max_year": 2008
+      },
+      "Taurus": {
+        "rows": 1,
+        "min_year": 1996,
+        "max_year": 1996
+      }
+    },
+    "Forthing": {
+      "S7": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      }
+    },
+    "Foton": {
+      "Other": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      }
+    },
+    "GAC": {
+      "EMKOO": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "EMPOW": {
+        "rows": 4,
+        "min_year": 2024,
+        "max_year": 2025
+      },
+      "GS4": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "GS4 Max": {
+        "rows": 2,
+        "min_year": 2026,
+        "max_year": 2026
+      }
+    },
+    "GMC": {
+      "Hummer EV": {
+        "rows": 8,
+        "min_year": 2024,
+        "max_year": 2025
+      },
+      "Pickup": {
+        "rows": 1,
+        "min_year": 1997,
+        "max_year": 1997
+      },
+      "Sierra": {
+        "rows": 3,
+        "min_year": 2024,
+        "max_year": 2025
+      },
+      "Terrain": {
+        "rows": 3,
+        "min_year": 2021,
+        "max_year": 2024
+      },
+      "Yukon": {
+        "rows": 3,
+        "min_year": 2003,
+        "max_year": 2026
+      },
+      "Yukon XL": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      }
+    },
+    "Geely": {
+      "CK 2": {
+        "rows": 2,
+        "min_year": 2009,
+        "max_year": 2010
+      },
+      "City Ray": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "Ck": {
+        "rows": 7,
+        "min_year": 2005,
+        "max_year": 2010
+      },
+      "Ck2": {
+        "rows": 1,
+        "min_year": 2009,
+        "max_year": 2009
+      },
+      "Coolray": {
+        "rows": 11,
+        "min_year": 2022,
+        "max_year": 2026
+      },
+      "EMGRAND X7": {
+        "rows": 3,
+        "min_year": 2019,
+        "max_year": 2020
+      },
+      "Emgrand": {
+        "rows": 4,
+        "min_year": 2015,
+        "max_year": 2019
+      },
+      "Emgrand 7": {
+        "rows": 72,
+        "min_year": 2010,
+        "max_year": 2019
+      },
+      "Emgrand X7": {
+        "rows": 20,
+        "min_year": 2013,
+        "max_year": 2020
+      },
+      "Englon": {
+        "rows": 1,
+        "min_year": 2010,
+        "max_year": 2010
+      },
+      "Frota": {
+        "rows": 2,
+        "min_year": 2004,
+        "max_year": 2005
+      },
+      "GX3 PRO": {
+        "rows": 2,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "GX3 Pro": {
+        "rows": 11,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "Imperial": {
+        "rows": 2,
+        "min_year": 2019,
+        "max_year": 2019
+      },
+      "MK": {
+        "rows": 1,
+        "min_year": 2008,
+        "max_year": 2008
+      },
+      "Maple": {
+        "rows": 8,
+        "min_year": 2005,
+        "max_year": 2010
+      },
+      "Okavango": {
+        "rows": 7,
+        "min_year": 2022,
+        "max_year": 2024
+      },
+      "Pandino": {
+        "rows": 24,
+        "min_year": 2010,
+        "max_year": 2015
+      },
+      "Sparky": {
+        "rows": 3,
+        "min_year": 2005,
+        "max_year": 2006
+      },
+      "Starray": {
+        "rows": 2,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "X 7": {
+        "rows": 1,
+        "min_year": 2014,
+        "max_year": 2014
+      },
+      "X Pandido": {
+        "rows": 2,
+        "min_year": 2014,
+        "max_year": 2014
+      },
+      "X Pandino": {
+        "rows": 2,
+        "min_year": 2015,
+        "max_year": 2015
+      }
+    },
+    "Genesis": {
+      "GV70": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      }
+    },
+    "Great Wall": {
+      "C30": {
+        "rows": 1,
+        "min_year": 2012,
+        "max_year": 2012
+      },
+      "Coolbear": {
+        "rows": 1,
+        "min_year": 2011,
+        "max_year": 2011
+      },
+      "Florid": {
+        "rows": 2,
+        "min_year": 2010,
+        "max_year": 2011
+      },
+      "Hover": {
+        "rows": 4,
+        "min_year": 2010,
+        "max_year": 2012
+      },
+      "Peri": {
+        "rows": 2,
+        "min_year": 2008,
+        "max_year": 2009
+      }
+    },
+    "Hafei": {
+      "Lobo": {
+        "rows": 3,
+        "min_year": 2005,
+        "max_year": 2012
+      }
+    },
+    "Haima": {
+      "Family": {
+        "rows": 1,
+        "min_year": 2009,
+        "max_year": 2009
+      },
+      "M3": {
+        "rows": 2,
+        "min_year": 2018,
+        "max_year": 2018
+      },
+      "S5": {
+        "rows": 2,
+        "min_year": 2018,
+        "max_year": 2018
+      }
+    },
+    "Haval": {
+      "H6": {
+        "rows": 9,
+        "min_year": 2022,
+        "max_year": 2026
+      },
+      "JOLION": {
+        "rows": 2,
+        "min_year": 2021,
+        "max_year": 2021
+      },
+      "Jolion": {
+        "rows": 5,
+        "min_year": 2022,
+        "max_year": 2025
+      }
+    },
+    "Hawtai": {
+      "A25": {
+        "rows": 3,
+        "min_year": 2017,
+        "max_year": 2017
+      }
+    },
+    "Honda": {
+      "Accord": {
+        "rows": 13,
+        "min_year": 1981,
+        "max_year": 2023
+      },
+      "CR-V": {
+        "rows": 13,
+        "min_year": 1996,
+        "max_year": 2025
+      },
+      "City": {
+        "rows": 24,
+        "min_year": 2005,
+        "max_year": 2019
+      },
+      "Civic": {
+        "rows": 76,
+        "min_year": 1981,
+        "max_year": 2022
+      },
+      "Cr-x del sol": {
+        "rows": 1,
+        "min_year": 1993,
+        "max_year": 1993
+      },
+      "HR-V": {
+        "rows": 6,
+        "min_year": 2006,
+        "max_year": 2025
+      },
+      "Jazz": {
+        "rows": 3,
+        "min_year": 2003,
+        "max_year": 2005
+      },
+      "Pilot": {
+        "rows": 1,
+        "min_year": 2018,
+        "max_year": 2018
+      },
+      "ZR-V": {
+        "rows": 3,
+        "min_year": 2023,
+        "max_year": 2025
+      },
+      "e:NP1": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "e:NS1": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      }
+    },
+    "Hongqi": {
+      "E-HS9": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      }
+    },
+    "Hummer": {
+      "H3": {
+        "rows": 1,
+        "min_year": 2007,
+        "max_year": 2007
+      },
+      "Hummer EV SUV": {
+        "rows": 3,
+        "min_year": 2024,
+        "max_year": 2025
+      },
+      "Other": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      }
+    },
+    "Hyundai": {
+      "Accent": {
+        "rows": 259,
+        "min_year": 1992,
+        "max_year": 2026
+      },
+      "Accent HCI": {
+        "rows": 17,
+        "min_year": 2008,
+        "max_year": 2022
+      },
+      "Accent RB": {
+        "rows": 85,
+        "min_year": 1998,
+        "max_year": 2026
+      },
+      "Atos": {
+        "rows": 38,
+        "min_year": 1998,
+        "max_year": 2011
+      },
+      "Avante": {
+        "rows": 62,
+        "min_year": 2000,
+        "max_year": 2025
+      },
+      "Bayon": {
+        "rows": 9,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "Centennial": {
+        "rows": 2,
+        "min_year": 2013,
+        "max_year": 2013
+      },
+      "Coupe": {
+        "rows": 17,
+        "min_year": 1994,
+        "max_year": 2007
+      },
+      "Creta": {
+        "rows": 29,
+        "min_year": 2016,
+        "max_year": 2023
+      },
+      "Elantra": {
+        "rows": 222,
+        "min_year": 1992,
+        "max_year": 2026
+      },
+      "Elantra AD": {
+        "rows": 37,
+        "min_year": 2016,
+        "max_year": 2026
+      },
+      "Elantra CN7": {
+        "rows": 45,
+        "min_year": 2021,
+        "max_year": 2026
+      },
+      "Elantra Coupe": {
+        "rows": 3,
+        "min_year": 1994,
+        "max_year": 2013
+      },
+      "Elantra HD": {
+        "rows": 74,
+        "min_year": 2007,
+        "max_year": 2023
+      },
+      "Elantra MD": {
+        "rows": 37,
+        "min_year": 2012,
+        "max_year": 2016
+      },
+      "Excel": {
+        "rows": 120,
+        "min_year": 1992,
+        "max_year": 1998
+      },
+      "Galloper": {
+        "rows": 3,
+        "min_year": 1992,
+        "max_year": 2001
+      },
+      "Getz": {
+        "rows": 46,
+        "min_year": 2002,
+        "max_year": 2011
+      },
+      "Grand I10": {
+        "rows": 11,
+        "min_year": 2015,
+        "max_year": 2020
+      },
+      "Grand i10": {
+        "rows": 6,
+        "min_year": 2015,
+        "max_year": 2017
+      },
+      "H1": {
+        "rows": 4,
+        "min_year": 2009,
+        "max_year": 2019
+      },
+      "HD260": {
+        "rows": 3,
+        "min_year": 2008,
+        "max_year": 2021
+      },
+      "I10": {
+        "rows": 72,
+        "min_year": 2008,
+        "max_year": 2022
+      },
+      "I20": {
+        "rows": 9,
+        "min_year": 2011,
+        "max_year": 2022
+      },
+      "I30": {
+        "rows": 13,
+        "min_year": 2008,
+        "max_year": 2026
+      },
+      "IX 20": {
+        "rows": 3,
+        "min_year": 2012,
+        "max_year": 2012
+      },
+      "IX 35": {
+        "rows": 25,
+        "min_year": 2013,
+        "max_year": 2016
+      },
+      "IX20": {
+        "rows": 2,
+        "min_year": 2012,
+        "max_year": 2012
+      },
+      "IX35": {
+        "rows": 17,
+        "min_year": 2013,
+        "max_year": 2016
+      },
+      "Ioniq 5": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "Ix20": {
+        "rows": 1,
+        "min_year": 2012,
+        "max_year": 2012
+      },
+      "Kona": {
+        "rows": 1,
+        "min_year": 2019,
+        "max_year": 2019
+      },
+      "Matrix": {
+        "rows": 132,
+        "min_year": 2001,
+        "max_year": 2025
+      },
+      "Palisade": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "Santa Fe": {
+        "rows": 11,
+        "min_year": 2011,
+        "max_year": 2025
+      },
+      "Santamo": {
+        "rows": 2,
+        "min_year": 2000,
+        "max_year": 2001
+      },
+      "Solaris": {
+        "rows": 16,
+        "min_year": 2016,
+        "max_year": 2017
+      },
+      "Sonata": {
+        "rows": 22,
+        "min_year": 1994,
+        "max_year": 2021
+      },
+      "Staria": {
+        "rows": 6,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "Tucson": {
+        "rows": 198,
+        "min_year": 2009,
+        "max_year": 2026
+      },
+      "Tucson GDI": {
+        "rows": 39,
+        "min_year": 2017,
+        "max_year": 2026
+      },
+      "Tucson NX4e": {
+        "rows": 13,
+        "min_year": 2020,
+        "max_year": 2025
+      },
+      "Tucson Turbo GDI": {
+        "rows": 12,
+        "min_year": 2017,
+        "max_year": 2025
+      },
+      "Veloster": {
+        "rows": 4,
+        "min_year": 2012,
+        "max_year": 2015
+      },
+      "Venue": {
+        "rows": 1,
+        "min_year": 2010,
+        "max_year": 2010
+      },
+      "Veracruz": {
+        "rows": 1,
+        "min_year": 2008,
+        "max_year": 2008
+      },
+      "Verna": {
+        "rows": 307,
+        "min_year": 2001,
+        "max_year": 2021
+      },
+      "Verna 1.6": {
+        "rows": 10,
+        "min_year": 2007,
+        "max_year": 2018
+      },
+      "Viva": {
+        "rows": 8,
+        "min_year": 1999,
+        "max_year": 2008
+      },
+      "XD": {
+        "rows": 6,
+        "min_year": 2003,
+        "max_year": 2006
+      }
+    },
+    "IM": {
+      "6": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "LS7": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      }
+    },
+    "Isuzu": {
+      "D-Max": {
+        "rows": 8,
+        "min_year": 1997,
+        "max_year": 2024
+      },
+      "NPR": {
+        "rows": 4,
+        "min_year": 2000,
+        "max_year": 2019
+      }
+    },
+    "Jac": {
+      "A13": {
+        "rows": 1,
+        "min_year": 2010,
+        "max_year": 2010
+      },
+      "B15": {
+        "rows": 1,
+        "min_year": 2012,
+        "max_year": 2012
+      },
+      "JS3": {
+        "rows": 2,
+        "min_year": 2022,
+        "max_year": 2024
+      },
+      "S3": {
+        "rows": 2,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "S4": {
+        "rows": 2,
+        "min_year": 2022,
+        "max_year": 2022
+      }
+    },
+    "Jaguar": {
+      "E-PACE": {
+        "rows": 2,
+        "min_year": 2019,
+        "max_year": 2020
+      },
+      "E-Pace": {
+        "rows": 3,
+        "min_year": 2019,
+        "max_year": 2020
+      },
+      "F-PACE": {
+        "rows": 10,
+        "min_year": 2018,
+        "max_year": 2024
+      },
+      "F-Pace": {
+        "rows": 18,
+        "min_year": 2018,
+        "max_year": 2025
+      },
+      "F-type": {
+        "rows": 6,
+        "min_year": 2016,
+        "max_year": 2021
+      },
+      "S-Type": {
+        "rows": 1,
+        "min_year": 2002,
+        "max_year": 2002
+      },
+      "X Type": {
+        "rows": 1,
+        "min_year": 2009,
+        "max_year": 2009
+      },
+      "XF": {
+        "rows": 4,
+        "min_year": 2009,
+        "max_year": 2018
+      },
+      "XJ": {
+        "rows": 2,
+        "min_year": 1996,
+        "max_year": 2009
+      },
+      "XJ6": {
+        "rows": 1,
+        "min_year": 1996,
+        "max_year": 1996
+      }
+    },
+    "Jeep": {
+      "Cherokee": {
+        "rows": 66,
+        "min_year": 1993,
+        "max_year": 2024
+      },
+      "Commander": {
+        "rows": 3,
+        "min_year": 2007,
+        "max_year": 2009
+      },
+      "Grand Cherokee": {
+        "rows": 114,
+        "min_year": 1978,
+        "max_year": 2025
+      },
+      "Grand Wagoneer": {
+        "rows": 1,
+        "min_year": 1989,
+        "max_year": 1989
+      },
+      "Grand cherokee 4xe": {
+        "rows": 2,
+        "min_year": 2018,
+        "max_year": 2018
+      },
+      "Komodo": {
+        "rows": 1,
+        "min_year": 2010,
+        "max_year": 2010
+      },
+      "Liberty": {
+        "rows": 22,
+        "min_year": 2002,
+        "max_year": 2013
+      },
+      "Other": {
+        "rows": 1,
+        "min_year": 1982,
+        "max_year": 1982
+      },
+      "Renegade": {
+        "rows": 70,
+        "min_year": 2015,
+        "max_year": 2023
+      },
+      "Wrangler": {
+        "rows": 49,
+        "min_year": 1991,
+        "max_year": 2018
+      },
+      "Wrangler Rubicon": {
+        "rows": 2,
+        "min_year": 2011,
+        "max_year": 2023
+      },
+      "Wrangler willys": {
+        "rows": 1,
+        "min_year": 1980,
+        "max_year": 1980
+      }
+    },
+    "Jetour": {
+      "Dashing": {
+        "rows": 15,
+        "min_year": 2024,
+        "max_year": 2026
+      },
+      "T1": {
+        "rows": 6,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "T2": {
+        "rows": 52,
+        "min_year": 2024,
+        "max_year": 2027
+      },
+      "X70": {
+        "rows": 19,
+        "min_year": 2021,
+        "max_year": 2026
+      },
+      "X70 - facelift": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "X70 Plus": {
+        "rows": 9,
+        "min_year": 2023,
+        "max_year": 2027
+      },
+      "X70 Plus CKD": {
+        "rows": 5,
+        "min_year": 2023,
+        "max_year": 2024
+      },
+      "X90": {
+        "rows": 11,
+        "min_year": 2024,
+        "max_year": 2026
+      },
+      "X90 Plus": {
+        "rows": 2,
+        "min_year": 2024,
+        "max_year": 2025
+      },
+      "X95": {
+        "rows": 12,
+        "min_year": 2022,
+        "max_year": 2023
+      }
+    },
+    "KGM": {
+      "Actyon": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "Torres": {
+        "rows": 3,
+        "min_year": 2023,
+        "max_year": 2025
+      }
+    },
+    "KYC": {
+      "1500": {
+        "rows": 1,
+        "min_year": 2005,
+        "max_year": 2005
+      },
+      "Box": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "Grandland": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      },
+      "Grecale": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "Lanos": {
+        "rows": 1,
+        "min_year": 2010,
+        "max_year": 2010
+      },
+      "Sorento": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "Soul": {
+        "rows": 1,
+        "min_year": 2010,
+        "max_year": 2010
+      }
+    },
+    "Kaiyi": {
+      "X3": {
+        "rows": 1,
+        "min_year": 2017,
+        "max_year": 2017
+      }
+    },
+    "Karry": {
+      "Q22": {
+        "rows": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      }
+    },
+    "Kia": {
+      "Cadenza": {
+        "rows": 2,
+        "min_year": 2004,
+        "max_year": 2013
+      },
+      "Carens": {
+        "rows": 95,
+        "min_year": 2004,
+        "max_year": 2024
+      },
+      "Carnival": {
+        "rows": 40,
+        "min_year": 1999,
+        "max_year": 2026
+      },
+      "Carnival MPV": {
+        "rows": 2,
+        "min_year": 2002,
+        "max_year": 2025
+      },
+      "Ceed": {
+        "rows": 18,
+        "min_year": 2016,
+        "max_year": 2024
+      },
+      "Cerato": {
+        "rows": 215,
+        "min_year": 2004,
+        "max_year": 2024
+      },
+      "Cerato Coupe": {
+        "rows": 8,
+        "min_year": 2011,
+        "max_year": 2016
+      },
+      "Cerato Koup": {
+        "rows": 7,
+        "min_year": 2010,
+        "max_year": 2016
+      },
+      "EV5": {
+        "rows": 2,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "Forte": {
+        "rows": 17,
+        "min_year": 2009,
+        "max_year": 2013
+      },
+      "Grand Cerato": {
+        "rows": 26,
+        "min_year": 2010,
+        "max_year": 2023
+      },
+      "K3": {
+        "rows": 48,
+        "min_year": 2010,
+        "max_year": 2024
+      },
+      "K4": {
+        "rows": 5,
+        "min_year": 2017,
+        "max_year": 2026
+      },
+      "K5": {
+        "rows": 5,
+        "min_year": 2022,
+        "max_year": 2026
+      },
+      "Mohave": {
+        "rows": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "Morning": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "Other": {
+        "rows": 1,
+        "min_year": 2000,
+        "max_year": 2000
+      },
+      "Pegas": {
+        "rows": 10,
+        "min_year": 2020,
+        "max_year": 2021
+      },
+      "Picanto": {
+        "rows": 134,
+        "min_year": 2004,
+        "max_year": 2023
+      },
+      "Pride": {
+        "rows": 73,
+        "min_year": 1992,
+        "max_year": 2014
+      },
+      "Rio": {
+        "rows": 149,
+        "min_year": 2000,
+        "max_year": 2021
+      },
+      "Saiba": {
+        "rows": 2,
+        "min_year": 2006,
+        "max_year": 2014
+      },
+      "Saipa": {
+        "rows": 2,
+        "min_year": 2009,
+        "max_year": 2014
+      },
+      "Seltos": {
+        "rows": 12,
+        "min_year": 2021,
+        "max_year": 2026
+      },
+      "Sephia": {
+        "rows": 63,
+        "min_year": 1993,
+        "max_year": 2002
+      },
+      "Shuma": {
+        "rows": 26,
+        "min_year": 1997,
+        "max_year": 2004
+      },
+      "Sonet": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "Sorento": {
+        "rows": 80,
+        "min_year": 2005,
+        "max_year": 2026
+      },
+      "Sorento Hybrid": {
+        "rows": 15,
+        "min_year": 2021,
+        "max_year": 2025
+      },
+      "Soul": {
+        "rows": 43,
+        "min_year": 2009,
+        "max_year": 2019
+      },
+      "Spectra": {
+        "rows": 31,
+        "min_year": 2000,
+        "max_year": 2005
+      },
+      "Sportage": {
+        "rows": 351,
+        "min_year": 2012,
+        "max_year": 2026
+      },
+      "Sportage Hybrid": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "Sportage L": {
+        "rows": 2,
+        "min_year": 2024,
+        "max_year": 2025
+      },
+      "XCeed": {
+        "rows": 10,
+        "min_year": 2022,
+        "max_year": 2025
+      },
+      "Xceed": {
+        "rows": 47,
+        "min_year": 2009,
+        "max_year": 2025
+      }
+    },
+    "King Long": {
+      "Van": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      }
+    },
+    "Lada": {
+      "1200": {
+        "rows": 3,
+        "min_year": 1979,
+        "max_year": 2006
+      },
+      "1500": {
+        "rows": 4,
+        "min_year": 1975,
+        "max_year": 1984
+      },
+      "2017": {
+        "rows": 3,
+        "min_year": 1992,
+        "max_year": 2010
+      },
+      "2103": {
+        "rows": 1,
+        "min_year": 1978,
+        "max_year": 1978
+      },
+      "2105": {
+        "rows": 33,
+        "min_year": 1982,
+        "max_year": 1996
+      },
+      "2106": {
+        "rows": 1,
+        "min_year": 1983,
+        "max_year": 1983
+      },
+      "2107": {
+        "rows": 91,
+        "min_year": 1983,
+        "max_year": 2016
+      },
+      "2110": {
+        "rows": 15,
+        "min_year": 2004,
+        "max_year": 2007
+      },
+      "2111": {
+        "rows": 1,
+        "min_year": 2007,
+        "max_year": 2007
+      },
+      "Aleko": {
+        "rows": 1,
+        "min_year": 1992,
+        "max_year": 1992
+      },
+      "Granta": {
+        "rows": 45,
+        "min_year": 2015,
+        "max_year": 2023
+      },
+      "Niva": {
+        "rows": 12,
+        "min_year": 1980,
+        "max_year": 1984
+      },
+      "Oka": {
+        "rows": 1,
+        "min_year": 2000,
+        "max_year": 2000
+      },
+      "Samara": {
+        "rows": 7,
+        "min_year": 1987,
+        "max_year": 2010
+      },
+      "Tavria": {
+        "rows": 1,
+        "min_year": 1994,
+        "max_year": 1994
+      }
+    },
+    "Lamborghini": {
+      "Huracan": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "URUS S": {
+        "rows": 2,
+        "min_year": 2022,
+        "max_year": 2023
+      },
+      "Urus": {
+        "rows": 2,
+        "min_year": 2021,
+        "max_year": 2023
+      }
+    },
+    "Lancia": {
+      "Dedra": {
+        "rows": 3,
+        "min_year": 1993,
+        "max_year": 1995
+      }
+    },
+    "Land Rover": {
+      "DEFENDER": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "Defender": {
+        "rows": 4,
+        "min_year": 2021,
+        "max_year": 2026
+      },
+      "Discovery": {
+        "rows": 11,
+        "min_year": 1994,
+        "max_year": 2021
+      },
+      "Discovery Sport": {
+        "rows": 7,
+        "min_year": 2016,
+        "max_year": 2025
+      },
+      "Evoque": {
+        "rows": 21,
+        "min_year": 2013,
+        "max_year": 2025
+      },
+      "LR2": {
+        "rows": 2,
+        "min_year": 2010,
+        "max_year": 2014
+      },
+      "LR3": {
+        "rows": 1,
+        "min_year": 2006,
+        "max_year": 2006
+      },
+      "LR4": {
+        "rows": 1,
+        "min_year": 2010,
+        "max_year": 2010
+      },
+      "Land rover": {
+        "rows": 3,
+        "min_year": 2021,
+        "max_year": 2022
+      },
+      "Range Rover": {
+        "rows": 15,
+        "min_year": 2010,
+        "max_year": 2025
+      },
+      "Range Rover Evoque": {
+        "rows": 18,
+        "min_year": 2020,
+        "max_year": 2024
+      },
+      "Range Rover SVR": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      },
+      "Range Rover Sport": {
+        "rows": 61,
+        "min_year": 2010,
+        "max_year": 2025
+      },
+      "Range Rover Sport SVR": {
+        "rows": 5,
+        "min_year": 2020,
+        "max_year": 2022
+      },
+      "Range Rover Vogue": {
+        "rows": 35,
+        "min_year": 2008,
+        "max_year": 2026
+      },
+      "Rover Defender": {
+        "rows": 3,
+        "min_year": 2020,
+        "max_year": 2026
+      },
+      "Rover Discovery": {
+        "rows": 4,
+        "min_year": 1996,
+        "max_year": 2019
+      },
+      "Rover Discovery sport": {
+        "rows": 3,
+        "min_year": 2017,
+        "max_year": 2025
+      },
+      "Rover Range Rover": {
+        "rows": 4,
+        "min_year": 2008,
+        "max_year": 2022
+      },
+      "Rover Range Rover Evoque": {
+        "rows": 13,
+        "min_year": 2013,
+        "max_year": 2024
+      },
+      "Rover Range Rover SVR": {
+        "rows": 2,
+        "min_year": 2016,
+        "max_year": 2021
+      },
+      "Rover Range Rover Sport": {
+        "rows": 35,
+        "min_year": 2010,
+        "max_year": 2024
+      },
+      "Rover Range Rover Sport SVR": {
+        "rows": 2,
+        "min_year": 2021,
+        "max_year": 2022
+      },
+      "Rover Range Rover Vogue": {
+        "rows": 16,
+        "min_year": 2015,
+        "max_year": 2025
+      },
+      "Rover Velar": {
+        "rows": 22,
+        "min_year": 2019,
+        "max_year": 2025
+      },
+      "Velar": {
+        "rows": 56,
+        "min_year": 2019,
+        "max_year": 2025
+      }
+    },
+    "Lexus": {
+      "LX": {
+        "rows": 2,
+        "min_year": 2020,
+        "max_year": 2021
+      }
+    },
+    "Li Auto": {
+      "L6": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "L7": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      }
+    },
+    "Lifan": {
+      "320": {
+        "rows": 5,
+        "min_year": 2010,
+        "max_year": 2013
+      },
+      "620": {
+        "rows": 1,
+        "min_year": 2011,
+        "max_year": 2011
+      },
+      "Foison": {
+        "rows": 2,
+        "min_year": 2014,
+        "max_year": 2016
+      },
+      "Other": {
+        "rows": 2,
+        "min_year": 2011,
+        "max_year": 2011
+      }
+    },
+    "Lincoln": {
+      "Navigator": {
+        "rows": 1,
+        "min_year": 1999,
+        "max_year": 1999
+      },
+      "Town Car": {
+        "rows": 2,
+        "min_year": 1998,
+        "max_year": 2008
+      }
+    },
+    "Lotus": {
+      "Emeya": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "Emira": {
+        "rows": 2,
+        "min_year": 2024,
+        "max_year": 2025
+      }
+    },
+    "Lynk & Co": {
+      "06": {
+        "rows": 2,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "900": {
+        "rows": 4,
+        "min_year": 2026,
+        "max_year": 2026
+      }
+    },
+    "MG": {
+      "3": {
+        "rows": 3,
+        "min_year": 2012,
+        "max_year": 2013
+      },
+      "350 S": {
+        "rows": 1,
+        "min_year": 2014,
+        "max_year": 2014
+      },
+      "5": {
+        "rows": 123,
+        "min_year": 2014,
+        "max_year": 2026
+      },
+      "6": {
+        "rows": 53,
+        "min_year": 2019,
+        "max_year": 2025
+      },
+      "7": {
+        "rows": 6,
+        "min_year": 2024,
+        "max_year": 2026
+      },
+      "750": {
+        "rows": 2,
+        "min_year": 2013,
+        "max_year": 2017
+      },
+      "C 350": {
+        "rows": 1,
+        "min_year": 2014,
+        "max_year": 2014
+      },
+      "Crossover": {
+        "rows": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "GT": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "HS": {
+        "rows": 98,
+        "min_year": 2019,
+        "max_year": 2026
+      },
+      "MG 1": {
+        "rows": 4,
+        "min_year": 2024,
+        "max_year": 2026
+      },
+      "MG 3": {
+        "rows": 2,
+        "min_year": 2012,
+        "max_year": 2012
+      },
+      "MG 4": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "MG 5": {
+        "rows": 79,
+        "min_year": 2020,
+        "max_year": 2027
+      },
+      "MG 6": {
+        "rows": 31,
+        "min_year": 2019,
+        "max_year": 2025
+      },
+      "MG 7": {
+        "rows": 7,
+        "min_year": 2025,
+        "max_year": 2026
+      },
+      "One": {
+        "rows": 22,
+        "min_year": 2024,
+        "max_year": 2026
+      },
+      "RX5": {
+        "rows": 69,
+        "min_year": 2018,
+        "max_year": 2026
+      },
+      "RX5 Plus": {
+        "rows": 13,
+        "min_year": 2022,
+        "max_year": 2026
+      },
+      "Rx5": {
+        "rows": 26,
+        "min_year": 2019,
+        "max_year": 2025
+      },
+      "ZR": {
+        "rows": 1,
+        "min_year": 2019,
+        "max_year": 2019
+      },
+      "ZS": {
+        "rows": 85,
+        "min_year": 2019,
+        "max_year": 2026
+      },
+      "ZS EV": {
+        "rows": 2,
+        "min_year": 2025,
+        "max_year": 2026
+      },
+      "ZST": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      }
+    },
+    "MINI": {
+      "Cabrio": {
+        "rows": 2,
+        "min_year": 2009,
+        "max_year": 2024
+      },
+      "Cooper": {
+        "rows": 29,
+        "min_year": 2005,
+        "max_year": 2026
+      },
+      "Cooper Countryman": {
+        "rows": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "Cooper F55": {
+        "rows": 1,
+        "min_year": 2019,
+        "max_year": 2019
+      },
+      "Cooper Paceman": {
+        "rows": 1,
+        "min_year": 2014,
+        "max_year": 2014
+      },
+      "Cooper S": {
+        "rows": 6,
+        "min_year": 2009,
+        "max_year": 2024
+      },
+      "Cooper s": {
+        "rows": 9,
+        "min_year": 2007,
+        "max_year": 2026
+      },
+      "Countryman": {
+        "rows": 17,
+        "min_year": 2016,
+        "max_year": 2025
+      },
+      "Countryman S": {
+        "rows": 12,
+        "min_year": 2011,
+        "max_year": 2024
+      },
+      "John Cooper Works": {
+        "rows": 11,
+        "min_year": 2005,
+        "max_year": 2026
+      },
+      "Paceman": {
+        "rows": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      }
+    },
+    "Mahindra": {
+      "Scorpio": {
+        "rows": 6,
+        "min_year": 2009,
+        "max_year": 2012
+      }
+    },
+    "Maserati": {
+      "Ghibli": {
+        "rows": 3,
+        "min_year": 2016,
+        "max_year": 2022
+      },
+      "GranTurismo": {
+        "rows": 1,
+        "min_year": 2008,
+        "max_year": 2008
+      },
+      "Grecale": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "Levante": {
+        "rows": 2,
+        "min_year": 2017,
+        "max_year": 2022
+      }
+    },
+    "Mazda": {
+      "121": {
+        "rows": 3,
+        "min_year": 1997,
+        "max_year": 1998
+      },
+      "2": {
+        "rows": 9,
+        "min_year": 2016,
+        "max_year": 2017
+      },
+      "3": {
+        "rows": 62,
+        "min_year": 1982,
+        "max_year": 2021
+      },
+      "323": {
+        "rows": 27,
+        "min_year": 1981,
+        "max_year": 2007
+      },
+      "626": {
+        "rows": 1,
+        "min_year": 1981,
+        "max_year": 1981
+      },
+      "929": {
+        "rows": 3,
+        "min_year": 1976,
+        "max_year": 1982
+      },
+      "CX 3": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      },
+      "Familia": {
+        "rows": 5,
+        "min_year": 1997,
+        "max_year": 1998
+      },
+      "RX": {
+        "rows": 1,
+        "min_year": 1976,
+        "max_year": 1976
+      }
+    },
+    "Mercedes-Benz": {
+      "180": {
+        "rows": 18,
+        "min_year": 1999,
+        "max_year": 2025
+      },
+      "190": {
+        "rows": 7,
+        "min_year": 1985,
+        "max_year": 1993
+      },
+      "200": {
+        "rows": 48,
+        "min_year": 1976,
+        "max_year": 2025
+      },
+      "220": {
+        "rows": 1,
+        "min_year": 1986,
+        "max_year": 1986
+      },
+      "230": {
+        "rows": 14,
+        "min_year": 1976,
+        "max_year": 2006
+      },
+      "240": {
+        "rows": 4,
+        "min_year": 1998,
+        "max_year": 2005
+      },
+      "250": {
+        "rows": 4,
+        "min_year": 2010,
+        "max_year": 2012
+      },
+      "250 SE": {
+        "rows": 1,
+        "min_year": 1965,
+        "max_year": 1965
+      },
+      "280": {
+        "rows": 2,
+        "min_year": 1976,
+        "max_year": 2006
+      },
+      "300": {
+        "rows": 3,
+        "min_year": 2010,
+        "max_year": 2020
+      },
+      "300D": {
+        "rows": 1,
+        "min_year": 2017,
+        "max_year": 2017
+      },
+      "320": {
+        "rows": 1,
+        "min_year": 1994,
+        "max_year": 1994
+      },
+      "500": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "A 150": {
+        "rows": 3,
+        "min_year": 2004,
+        "max_year": 2009
+      },
+      "A 180": {
+        "rows": 6,
+        "min_year": 2016,
+        "max_year": 2022
+      },
+      "A 200": {
+        "rows": 12,
+        "min_year": 2013,
+        "max_year": 2023
+      },
+      "A 35 AMG": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "A150": {
+        "rows": 2,
+        "min_year": 1998,
+        "max_year": 2006
+      },
+      "A180": {
+        "rows": 14,
+        "min_year": 2018,
+        "max_year": 2022
+      },
+      "A200": {
+        "rows": 31,
+        "min_year": 1977,
+        "max_year": 2024
+      },
+      "A35": {
+        "rows": 2,
+        "min_year": 2021,
+        "max_year": 2022
+      },
+      "AMG GT": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      },
+      "B 150": {
+        "rows": 3,
+        "min_year": 2006,
+        "max_year": 2007
+      },
+      "B 160": {
+        "rows": 3,
+        "min_year": 2010,
+        "max_year": 2011
+      },
+      "B 180": {
+        "rows": 12,
+        "min_year": 2014,
+        "max_year": 2021
+      },
+      "B 200": {
+        "rows": 16,
+        "min_year": 2013,
+        "max_year": 2022
+      },
+      "B150": {
+        "rows": 3,
+        "min_year": 2006,
+        "max_year": 2007
+      },
+      "B160": {
+        "rows": 3,
+        "min_year": 2010,
+        "max_year": 2011
+      },
+      "B180": {
+        "rows": 21,
+        "min_year": 2013,
+        "max_year": 2021
+      },
+      "B200": {
+        "rows": 8,
+        "min_year": 2013,
+        "max_year": 2023
+      },
+      "C 180": {
+        "rows": 179,
+        "min_year": 1994,
+        "max_year": 2026
+      },
+      "C 180 station": {
+        "rows": 5,
+        "min_year": 2004,
+        "max_year": 2026
+      },
+      "C 200": {
+        "rows": 75,
+        "min_year": 2002,
+        "max_year": 2026
+      },
+      "C 200 AMG": {
+        "rows": 9,
+        "min_year": 2008,
+        "max_year": 2025
+      },
+      "C 230": {
+        "rows": 1,
+        "min_year": 2007,
+        "max_year": 2007
+      },
+      "C 250": {
+        "rows": 13,
+        "min_year": 2010,
+        "max_year": 2013
+      },
+      "C 280": {
+        "rows": 8,
+        "min_year": 2008,
+        "max_year": 2009
+      },
+      "C 300": {
+        "rows": 5,
+        "min_year": 2008,
+        "max_year": 2022
+      },
+      "C AMG": {
+        "rows": 1,
+        "min_year": 2019,
+        "max_year": 2019
+      },
+      "C Class": {
+        "rows": 2,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "C Coupe": {
+        "rows": 2,
+        "min_year": 2019,
+        "max_year": 2020
+      },
+      "C180": {
+        "rows": 431,
+        "min_year": 1981,
+        "max_year": 2026
+      },
+      "C200": {
+        "rows": 179,
+        "min_year": 1970,
+        "max_year": 2026
+      },
+      "C230": {
+        "rows": 2,
+        "min_year": 2006,
+        "max_year": 2006
+      },
+      "C240": {
+        "rows": 2,
+        "min_year": 2003,
+        "max_year": 2003
+      },
+      "C250": {
+        "rows": 9,
+        "min_year": 2010,
+        "max_year": 2012
+      },
+      "C260L": {
+        "rows": 4,
+        "min_year": 2023,
+        "max_year": 2024
+      },
+      "C280": {
+        "rows": 4,
+        "min_year": 2008,
+        "max_year": 2009
+      },
+      "C300": {
+        "rows": 14,
+        "min_year": 2010,
+        "max_year": 2022
+      },
+      "C350": {
+        "rows": 1,
+        "min_year": 2008,
+        "max_year": 2008
+      },
+      "C43": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "C43 AMG": {
+        "rows": 2,
+        "min_year": 2023,
+        "max_year": 2025
+      },
+      "CLA 180": {
+        "rows": 46,
+        "min_year": 2014,
+        "max_year": 2025
+      },
+      "CLA 200": {
+        "rows": 72,
+        "min_year": 2014,
+        "max_year": 2026
+      },
+      "CLA Class": {
+        "rows": 2,
+        "min_year": 2015,
+        "max_year": 2021
+      },
+      "CLE 200": {
+        "rows": 15,
+        "min_year": 2022,
+        "max_year": 2026
+      },
+      "CLE 300": {
+        "rows": 2,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "CLS": {
+        "rows": 1,
+        "min_year": 2007,
+        "max_year": 2007
+      },
+      "CLS 550": {
+        "rows": 1,
+        "min_year": 2006,
+        "max_year": 2006
+      },
+      "CLS Class": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "E 180": {
+        "rows": 26,
+        "min_year": 2016,
+        "max_year": 2019
+      },
+      "E 200": {
+        "rows": 90,
+        "min_year": 1989,
+        "max_year": 2026
+      },
+      "E 200 AMG": {
+        "rows": 9,
+        "min_year": 2017,
+        "max_year": 2025
+      },
+      "E 230": {
+        "rows": 5,
+        "min_year": 1980,
+        "max_year": 2008
+      },
+      "E 240": {
+        "rows": 5,
+        "min_year": 1999,
+        "max_year": 2004
+      },
+      "E 250": {
+        "rows": 18,
+        "min_year": 2010,
+        "max_year": 2019
+      },
+      "E 280": {
+        "rows": 3,
+        "min_year": 2006,
+        "max_year": 2008
+      },
+      "E 300": {
+        "rows": 17,
+        "min_year": 2010,
+        "max_year": 2025
+      },
+      "E 320": {
+        "rows": 3,
+        "min_year": 2004,
+        "max_year": 2005
+      },
+      "E 350": {
+        "rows": 5,
+        "min_year": 2005,
+        "max_year": 2019
+      },
+      "E 53 AMG": {
+        "rows": 2,
+        "min_year": 2017,
+        "max_year": 2021
+      },
+      "E Cabriolet": {
+        "rows": 1,
+        "min_year": 2012,
+        "max_year": 2012
+      },
+      "E Class": {
+        "rows": 4,
+        "min_year": 2024,
+        "max_year": 2026
+      },
+      "E180": {
+        "rows": 35,
+        "min_year": 1984,
+        "max_year": 2019
+      },
+      "E200": {
+        "rows": 240,
+        "min_year": 1973,
+        "max_year": 2026
+      },
+      "E230": {
+        "rows": 13,
+        "min_year": 1977,
+        "max_year": 2009
+      },
+      "E240": {
+        "rows": 14,
+        "min_year": 1998,
+        "max_year": 2005
+      },
+      "E250": {
+        "rows": 22,
+        "min_year": 2010,
+        "max_year": 2017
+      },
+      "E280": {
+        "rows": 10,
+        "min_year": 1984,
+        "max_year": 2008
+      },
+      "E300": {
+        "rows": 47,
+        "min_year": 2010,
+        "max_year": 2025
+      },
+      "E300e": {
+        "rows": 5,
+        "min_year": 2021,
+        "max_year": 2025
+      },
+      "E320": {
+        "rows": 4,
+        "min_year": 2003,
+        "max_year": 2008
+      },
+      "E350": {
+        "rows": 17,
+        "min_year": 2005,
+        "max_year": 2024
+      },
+      "E53 AMG": {
+        "rows": 1,
+        "min_year": 2017,
+        "max_year": 2017
+      },
+      "EQA 250": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "EQA 260": {
+        "rows": 3,
+        "min_year": 2024,
+        "max_year": 2025
+      },
+      "EQB": {
+        "rows": 2,
+        "min_year": 2023,
+        "max_year": 2024
+      },
+      "EQB 260": {
+        "rows": 4,
+        "min_year": 2023,
+        "max_year": 2024
+      },
+      "EQB 300": {
+        "rows": 2,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "EQB 350": {
+        "rows": 8,
+        "min_year": 2022,
+        "max_year": 2024
+      },
+      "EQE": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "EQE 300": {
+        "rows": 2,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "EQE 350": {
+        "rows": 9,
+        "min_year": 2022,
+        "max_year": 2024
+      },
+      "EQE 500": {
+        "rows": 6,
+        "min_year": 2024,
+        "max_year": 2025
+      },
+      "EQE SUV": {
+        "rows": 2,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "EQS 450": {
+        "rows": 5,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "EQS 450+": {
+        "rows": 4,
+        "min_year": 2022,
+        "max_year": 2023
+      },
+      "EQS 500": {
+        "rows": 2,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "EQS 53": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "EQS 580": {
+        "rows": 6,
+        "min_year": 2023,
+        "max_year": 2024
+      },
+      "EQS SUV": {
+        "rows": 3,
+        "min_year": 2023,
+        "max_year": 2025
+      },
+      "EQV 300": {
+        "rows": 4,
+        "min_year": 2021,
+        "max_year": 2024
+      },
+      "G 500": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      },
+      "G 63": {
+        "rows": 5,
+        "min_year": 2019,
+        "max_year": 2024
+      },
+      "G 65 AMG": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      },
+      "G Class": {
+        "rows": 1,
+        "min_year": 2004,
+        "max_year": 2004
+      },
+      "G-Class": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "G500": {
+        "rows": 6,
+        "min_year": 2021,
+        "max_year": 2022
+      },
+      "G580 with EQ Technology": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "G63": {
+        "rows": 31,
+        "min_year": 2021,
+        "max_year": 2025
+      },
+      "GL-Class": {
+        "rows": 3,
+        "min_year": 2022,
+        "max_year": 2023
+      },
+      "GLA": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "GLA 180": {
+        "rows": 3,
+        "min_year": 2017,
+        "max_year": 2023
+      },
+      "GLA 200": {
+        "rows": 75,
+        "min_year": 2014,
+        "max_year": 2026
+      },
+      "GLC": {
+        "rows": 11,
+        "min_year": 2019,
+        "max_year": 2026
+      },
+      "GLC 200": {
+        "rows": 62,
+        "min_year": 2020,
+        "max_year": 2026
+      },
+      "GLC 250": {
+        "rows": 5,
+        "min_year": 2019,
+        "max_year": 2019
+      },
+      "GLC 300": {
+        "rows": 61,
+        "min_year": 2019,
+        "max_year": 2026
+      },
+      "GLC 300 COUPE": {
+        "rows": 5,
+        "min_year": 2020,
+        "max_year": 2025
+      },
+      "GLC 43": {
+        "rows": 17,
+        "min_year": 2018,
+        "max_year": 2026
+      },
+      "GLC300 AMG": {
+        "rows": 1,
+        "min_year": 2020,
+        "max_year": 2020
+      },
+      "GLE": {
+        "rows": 5,
+        "min_year": 2021,
+        "max_year": 2025
+      },
+      "GLE 450": {
+        "rows": 44,
+        "min_year": 2021,
+        "max_year": 2025
+      },
+      "GLE 500": {
+        "rows": 1,
+        "min_year": 2018,
+        "max_year": 2018
+      },
+      "GLK": {
+        "rows": 1,
+        "min_year": 2014,
+        "max_year": 2014
+      },
+      "GLK 250": {
+        "rows": 6,
+        "min_year": 2010,
+        "max_year": 2015
+      },
+      "GLK 300": {
+        "rows": 11,
+        "min_year": 2010,
+        "max_year": 2010
+      },
+      "GLK 350": {
+        "rows": 6,
+        "min_year": 2011,
+        "max_year": 2011
+      },
+      "GLS": {
+        "rows": 36,
+        "min_year": 2021,
+        "max_year": 2025
+      },
+      "GLS 580": {
+        "rows": 6,
+        "min_year": 2020,
+        "max_year": 2025
+      },
+      "GLS 580 Maybach": {
+        "rows": 2,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "GT 43": {
+        "rows": 7,
+        "min_year": 2021,
+        "max_year": 2022
+      },
+      "GT 53": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      },
+      "Gle 450": {
+        "rows": 10,
+        "min_year": 2021,
+        "max_year": 2026
+      },
+      "Maybach": {
+        "rows": 7,
+        "min_year": 2009,
+        "max_year": 2024
+      },
+      "Maybach GLS": {
+        "rows": 3,
+        "min_year": 2022,
+        "max_year": 2023
+      },
+      "Maybach S 560": {
+        "rows": 1,
+        "min_year": 2008,
+        "max_year": 2008
+      },
+      "Maybach S 680": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "S 320": {
+        "rows": 3,
+        "min_year": 1997,
+        "max_year": 2001
+      },
+      "S 350": {
+        "rows": 5,
+        "min_year": 2009,
+        "max_year": 2009
+      },
+      "S 400": {
+        "rows": 4,
+        "min_year": 2014,
+        "max_year": 2017
+      },
+      "S 450": {
+        "rows": 17,
+        "min_year": 2018,
+        "max_year": 2025
+      },
+      "S 500": {
+        "rows": 10,
+        "min_year": 2008,
+        "max_year": 2021
+      },
+      "S 560": {
+        "rows": 1,
+        "min_year": 2019,
+        "max_year": 2019
+      },
+      "S280": {
+        "rows": 1,
+        "min_year": 1980,
+        "max_year": 1980
+      },
+      "S300": {
+        "rows": 3,
+        "min_year": 1982,
+        "max_year": 1992
+      },
+      "S320": {
+        "rows": 3,
+        "min_year": 1993,
+        "max_year": 2001
+      },
+      "S350": {
+        "rows": 6,
+        "min_year": 2006,
+        "max_year": 2011
+      },
+      "S400": {
+        "rows": 8,
+        "min_year": 2015,
+        "max_year": 2017
+      },
+      "S450": {
+        "rows": 30,
+        "min_year": 2018,
+        "max_year": 2025
+      },
+      "S500": {
+        "rows": 26,
+        "min_year": 2007,
+        "max_year": 2022
+      },
+      "S550": {
+        "rows": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "S560": {
+        "rows": 6,
+        "min_year": 2018,
+        "max_year": 2020
+      },
+      "S580": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "SEL 280": {
+        "rows": 1,
+        "min_year": 1980,
+        "max_year": 1980
+      },
+      "SEL 300": {
+        "rows": 2,
+        "min_year": 1982,
+        "max_year": 1992
+      },
+      "SEL 500": {
+        "rows": 1,
+        "min_year": 2002,
+        "max_year": 2002
+      },
+      "SL Roadster": {
+        "rows": 4,
+        "min_year": 2023,
+        "max_year": 2024
+      },
+      "SL-Class": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "SL55 AMG": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "SLC-Class": {
+        "rows": 1,
+        "min_year": 2019,
+        "max_year": 2019
+      },
+      "SLK": {
+        "rows": 1,
+        "min_year": 2017,
+        "max_year": 2017
+      },
+      "SLK 55 AMG": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "Sl 500": {
+        "rows": 1,
+        "min_year": 2002,
+        "max_year": 2002
+      },
+      "V 250": {
+        "rows": 12,
+        "min_year": 2020,
+        "max_year": 2025
+      },
+      "V 300": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "V300": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "Viano": {
+        "rows": 6,
+        "min_year": 2021,
+        "max_year": 2026
+      },
+      "Vito": {
+        "rows": 3,
+        "min_year": 2013,
+        "max_year": 2025
+      },
+      "sprinter": {
+        "rows": 2,
+        "min_year": 2022,
+        "max_year": 2024
+      }
+    },
+    "Mitsubishi": {
+      "Atrage": {
+        "rows": 8,
+        "min_year": 2014,
+        "max_year": 2023
+      },
+      "Attrage": {
+        "rows": 17,
+        "min_year": 2014,
+        "max_year": 2025
+      },
+      "Colt": {
+        "rows": 7,
+        "min_year": 1983,
+        "max_year": 2007
+      },
+      "Destinator": {
+        "rows": 1,
+        "min_year": 1998,
+        "max_year": 1998
+      },
+      "Eclipse": {
+        "rows": 28,
+        "min_year": 2018,
+        "max_year": 2025
+      },
+      "Eclipse Cross": {
+        "rows": 16,
+        "min_year": 2018,
+        "max_year": 2025
+      },
+      "Evolution": {
+        "rows": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "Galant": {
+        "rows": 7,
+        "min_year": 1977,
+        "max_year": 1999
+      },
+      "L 200": {
+        "rows": 1,
+        "min_year": 2003,
+        "max_year": 2003
+      },
+      "L200": {
+        "rows": 1,
+        "min_year": 1999,
+        "max_year": 1999
+      },
+      "Lancer": {
+        "rows": 220,
+        "min_year": 1984,
+        "max_year": 2018
+      },
+      "Lancer Crystala": {
+        "rows": 21,
+        "min_year": 1993,
+        "max_year": 2000
+      },
+      "Lancer EX Shark": {
+        "rows": 53,
+        "min_year": 2008,
+        "max_year": 2018
+      },
+      "Lancer Puma": {
+        "rows": 71,
+        "min_year": 2004,
+        "max_year": 2014
+      },
+      "Lancer Shark": {
+        "rows": 9,
+        "min_year": 2008,
+        "max_year": 2017
+      },
+      "Mirage": {
+        "rows": 9,
+        "min_year": 1997,
+        "max_year": 2026
+      },
+      "Montero": {
+        "rows": 3,
+        "min_year": 1999,
+        "max_year": 2015
+      },
+      "Nativa": {
+        "rows": 1,
+        "min_year": 2008,
+        "max_year": 2008
+      },
+      "Other": {
+        "rows": 1,
+        "min_year": 1992,
+        "max_year": 1992
+      },
+      "Outlander": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "Outlander Sport": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "Pajero": {
+        "rows": 63,
+        "min_year": 1990,
+        "max_year": 2022
+      },
+      "Pickup": {
+        "rows": 1,
+        "min_year": 2003,
+        "max_year": 2003
+      },
+      "Space Star": {
+        "rows": 1,
+        "min_year": 2001,
+        "max_year": 2001
+      },
+      "Xpander": {
+        "rows": 22,
+        "min_year": 2019,
+        "max_year": 2024
+      },
+      "Xpander Cross": {
+        "rows": 2,
+        "min_year": 2023,
+        "max_year": 2024
+      }
+    },
+    "Nissan": {
+      "Altima": {
+        "rows": 1,
+        "min_year": 2008,
+        "max_year": 2008
+      },
+      "Armada": {
+        "rows": 2,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "Bluebird": {
+        "rows": 3,
+        "min_year": 1987,
+        "max_year": 2011
+      },
+      "Datsun": {
+        "rows": 10,
+        "min_year": 1976,
+        "max_year": 2000
+      },
+      "Juke": {
+        "rows": 65,
+        "min_year": 2011,
+        "max_year": 2026
+      },
+      "Livina": {
+        "rows": 5,
+        "min_year": 1995,
+        "max_year": 2012
+      },
+      "March": {
+        "rows": 3,
+        "min_year": 1990,
+        "max_year": 1991
+      },
+      "Maxima": {
+        "rows": 1,
+        "min_year": 1999,
+        "max_year": 1999
+      },
+      "N6": {
+        "rows": 1,
+        "min_year": 2003,
+        "max_year": 2003
+      },
+      "N7": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "Other": {
+        "rows": 1,
+        "min_year": 1994,
+        "max_year": 1994
+      },
+      "Pathfinder": {
+        "rows": 5,
+        "min_year": 2013,
+        "max_year": 2015
+      },
+      "Patrol": {
+        "rows": 5,
+        "min_year": 2020,
+        "max_year": 2026
+      },
+      "Pick up": {
+        "rows": 3,
+        "min_year": 2000,
+        "max_year": 2015
+      },
+      "Pickup": {
+        "rows": 5,
+        "min_year": 2008,
+        "max_year": 2015
+      },
+      "Pulsar": {
+        "rows": 1,
+        "min_year": 1984,
+        "max_year": 1984
+      },
+      "Qashqai": {
+        "rows": 251,
+        "min_year": 2011,
+        "max_year": 2026
+      },
+      "Sentra": {
+        "rows": 163,
+        "min_year": 2013,
+        "max_year": 2026
+      },
+      "Sunny": {
+        "rows": 450,
+        "min_year": 1984,
+        "max_year": 2027
+      },
+      "Tiida": {
+        "rows": 27,
+        "min_year": 2006,
+        "max_year": 2015
+      },
+      "X-Trail": {
+        "rows": 23,
+        "min_year": 1999,
+        "max_year": 2025
+      },
+      "XTrail": {
+        "rows": 8,
+        "min_year": 2007,
+        "max_year": 2025
+      }
+    },
+    "Opel": {
+      "Adam": {
+        "rows": 1,
+        "min_year": 2004,
+        "max_year": 2004
+      },
+      "Ascona": {
+        "rows": 1,
+        "min_year": 1984,
+        "max_year": 1984
+      },
+      "Astra": {
+        "rows": 334,
+        "min_year": 1997,
+        "max_year": 2021
+      },
+      "Cascada": {
+        "rows": 3,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "Corsa": {
+        "rows": 168,
+        "min_year": 1994,
+        "max_year": 2026
+      },
+      "Cross Land": {
+        "rows": 26,
+        "min_year": 2018,
+        "max_year": 2025
+      },
+      "Crossland": {
+        "rows": 64,
+        "min_year": 2018,
+        "max_year": 2025
+      },
+      "Grand Land": {
+        "rows": 17,
+        "min_year": 2018,
+        "max_year": 2025
+      },
+      "Grandland": {
+        "rows": 49,
+        "min_year": 2018,
+        "max_year": 2025
+      },
+      "Insignia": {
+        "rows": 106,
+        "min_year": 2007,
+        "max_year": 2020
+      },
+      "Meriva": {
+        "rows": 9,
+        "min_year": 2015,
+        "max_year": 2016
+      },
+      "Mokka": {
+        "rows": 33,
+        "min_year": 2016,
+        "max_year": 2026
+      },
+      "Other": {
+        "rows": 1,
+        "min_year": 1996,
+        "max_year": 1996
+      },
+      "Tigra": {
+        "rows": 1,
+        "min_year": 1997,
+        "max_year": 1997
+      },
+      "Vectra": {
+        "rows": 178,
+        "min_year": 1969,
+        "max_year": 2008
+      }
+    },
+    "Other make": {
+      "Other": {
+        "rows": 1,
+        "min_year": 2019,
+        "max_year": 2019
+      }
+    },
+    "Perodua": {
+      "Kelisa": {
+        "rows": 2,
+        "min_year": 2008,
+        "max_year": 2008
+      }
+    },
+    "Peugeot": {
+      "104": {
+        "rows": 1,
+        "min_year": 1981,
+        "max_year": 1981
+      },
+      "106": {
+        "rows": 1,
+        "min_year": 1997,
+        "max_year": 1997
+      },
+      "2008": {
+        "rows": 94,
+        "min_year": 2015,
+        "max_year": 2026
+      },
+      "205": {
+        "rows": 3,
+        "min_year": 1984,
+        "max_year": 1994
+      },
+      "206": {
+        "rows": 28,
+        "min_year": 2000,
+        "max_year": 2013
+      },
+      "207": {
+        "rows": 8,
+        "min_year": 2007,
+        "max_year": 2011
+      },
+      "208": {
+        "rows": 9,
+        "min_year": 2013,
+        "max_year": 2022
+      },
+      "3008": {
+        "rows": 165,
+        "min_year": 1979,
+        "max_year": 2026
+      },
+      "301": {
+        "rows": 104,
+        "min_year": 2014,
+        "max_year": 2022
+      },
+      "305": {
+        "rows": 10,
+        "min_year": 1979,
+        "max_year": 1981
+      },
+      "307": {
+        "rows": 51,
+        "min_year": 2002,
+        "max_year": 2013
+      },
+      "307 SW": {
+        "rows": 17,
+        "min_year": 2005,
+        "max_year": 2008
+      },
+      "308": {
+        "rows": 17,
+        "min_year": 2005,
+        "max_year": 2021
+      },
+      "308 SW": {
+        "rows": 7,
+        "min_year": 2009,
+        "max_year": 2011
+      },
+      "308 sw": {
+        "rows": 5,
+        "min_year": 2009,
+        "max_year": 2011
+      },
+      "309": {
+        "rows": 1,
+        "min_year": 1988,
+        "max_year": 1988
+      },
+      "404": {
+        "rows": 1,
+        "min_year": 1975,
+        "max_year": 1975
+      },
+      "405": {
+        "rows": 106,
+        "min_year": 1978,
+        "max_year": 2010
+      },
+      "406": {
+        "rows": 32,
+        "min_year": 1997,
+        "max_year": 2006
+      },
+      "407": {
+        "rows": 8,
+        "min_year": 2005,
+        "max_year": 2011
+      },
+      "408": {
+        "rows": 31,
+        "min_year": 2012,
+        "max_year": 2026
+      },
+      "5008": {
+        "rows": 61,
+        "min_year": 2011,
+        "max_year": 2026
+      },
+      "504": {
+        "rows": 55,
+        "min_year": 1973,
+        "max_year": 1983
+      },
+      "504 SW": {
+        "rows": 10,
+        "min_year": 1976,
+        "max_year": 1983
+      },
+      "505": {
+        "rows": 17,
+        "min_year": 1978,
+        "max_year": 1988
+      },
+      "508": {
+        "rows": 110,
+        "min_year": 2012,
+        "max_year": 2024
+      },
+      "605": {
+        "rows": 2,
+        "min_year": 1993,
+        "max_year": 1995
+      },
+      "607": {
+        "rows": 1,
+        "min_year": 2005,
+        "max_year": 2005
+      },
+      "Other": {
+        "rows": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "Pars": {
+        "rows": 2,
+        "min_year": 2009,
+        "max_year": 2009
+      },
+      "Partner": {
+        "rows": 1,
+        "min_year": 2007,
+        "max_year": 2007
+      },
+      "RCZ": {
+        "rows": 4,
+        "min_year": 2011,
+        "max_year": 2014
+      }
+    },
+    "Porsche": {
+      "718 Boxster": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "911": {
+        "rows": 7,
+        "min_year": 2020,
+        "max_year": 2026
+      },
+      "Boxster": {
+        "rows": 7,
+        "min_year": 2019,
+        "max_year": 2024
+      },
+      "Carrera": {
+        "rows": 2,
+        "min_year": 2021,
+        "max_year": 2022
+      },
+      "Cayenne": {
+        "rows": 43,
+        "min_year": 2004,
+        "max_year": 2026
+      },
+      "Cayenne Coupe": {
+        "rows": 3,
+        "min_year": 2022,
+        "max_year": 2026
+      },
+      "Cayenne New": {
+        "rows": 1,
+        "min_year": 2008,
+        "max_year": 2008
+      },
+      "Cayenne S": {
+        "rows": 7,
+        "min_year": 2008,
+        "max_year": 2026
+      },
+      "Cayman": {
+        "rows": 2,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "Macan": {
+        "rows": 49,
+        "min_year": 2017,
+        "max_year": 2026
+      },
+      "Macan Electric": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "Panamera": {
+        "rows": 5,
+        "min_year": 2010,
+        "max_year": 2024
+      },
+      "Taycan": {
+        "rows": 4,
+        "min_year": 2022,
+        "max_year": 2024
+      }
+    },
+    "Proton": {
+      "Exora": {
+        "rows": 1,
+        "min_year": 2019,
+        "max_year": 2019
+      },
+      "Gen 2": {
+        "rows": 8,
+        "min_year": 2007,
+        "max_year": 2013
+      },
+      "Gen-2": {
+        "rows": 17,
+        "min_year": 2006,
+        "max_year": 2016
+      },
+      "Persona": {
+        "rows": 15,
+        "min_year": 2005,
+        "max_year": 2016
+      },
+      "Preve": {
+        "rows": 4,
+        "min_year": 2019,
+        "max_year": 2019
+      },
+      "Saga": {
+        "rows": 9,
+        "min_year": 2010,
+        "max_year": 2026
+      },
+      "Waja": {
+        "rows": 10,
+        "min_year": 2005,
+        "max_year": 2009
+      },
+      "Wira": {
+        "rows": 13,
+        "min_year": 1999,
+        "max_year": 2006
+      }
+    },
+    "ROX": {
+      "01": {
+        "rows": 6,
+        "min_year": 2025,
+        "max_year": 2026
+      }
+    },
+    "Renault": {
+      "11": {
+        "rows": 2,
+        "min_year": 2004,
+        "max_year": 2011
+      },
+      "14": {
+        "rows": 2,
+        "min_year": 2013,
+        "max_year": 2014
+      },
+      "18": {
+        "rows": 4,
+        "min_year": 1983,
+        "max_year": 2018
+      },
+      "19": {
+        "rows": 11,
+        "min_year": 1984,
+        "max_year": 2021
+      },
+      "21": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      },
+      "25": {
+        "rows": 1,
+        "min_year": 1986,
+        "max_year": 1986
+      },
+      "5": {
+        "rows": 6,
+        "min_year": 1985,
+        "max_year": 2005
+      },
+      "9": {
+        "rows": 5,
+        "min_year": 1982,
+        "max_year": 1989
+      },
+      "Austral": {
+        "rows": 9,
+        "min_year": 2024,
+        "max_year": 2026
+      },
+      "Captur": {
+        "rows": 26,
+        "min_year": 2016,
+        "max_year": 2019
+      },
+      "Clio": {
+        "rows": 117,
+        "min_year": 1990,
+        "max_year": 2022
+      },
+      "Dokker": {
+        "rows": 3,
+        "min_year": 2019,
+        "max_year": 2021
+      },
+      "Duster": {
+        "rows": 177,
+        "min_year": 2010,
+        "max_year": 2027
+      },
+      "Espace": {
+        "rows": 1,
+        "min_year": 2002,
+        "max_year": 2002
+      },
+      "Fluence": {
+        "rows": 94,
+        "min_year": 2010,
+        "max_year": 2017
+      },
+      "Kadjar": {
+        "rows": 138,
+        "min_year": 2016,
+        "max_year": 2023
+      },
+      "Kardian": {
+        "rows": 5,
+        "min_year": 2025,
+        "max_year": 2026
+      },
+      "Laguna": {
+        "rows": 5,
+        "min_year": 1995,
+        "max_year": 2017
+      },
+      "Lodgy": {
+        "rows": 2,
+        "min_year": 2017,
+        "max_year": 2017
+      },
+      "Logan": {
+        "rows": 451,
+        "min_year": 2008,
+        "max_year": 2022
+      },
+      "Logan MCV": {
+        "rows": 16,
+        "min_year": 2009,
+        "max_year": 2022
+      },
+      "Megane": {
+        "rows": 321,
+        "min_year": 1999,
+        "max_year": 2026
+      },
+      "Optima": {
+        "rows": 10,
+        "min_year": 1997,
+        "max_year": 1999
+      },
+      "Rainbow": {
+        "rows": 11,
+        "min_year": 1997,
+        "max_year": 2019
+      },
+      "Sandero": {
+        "rows": 85,
+        "min_year": 2011,
+        "max_year": 2022
+      },
+      "Sandero Step Way": {
+        "rows": 55,
+        "min_year": 2012,
+        "max_year": 2023
+      },
+      "Sandero Stepway": {
+        "rows": 82,
+        "min_year": 2013,
+        "max_year": 2023
+      },
+      "Scala": {
+        "rows": 5,
+        "min_year": 2010,
+        "max_year": 2011
+      },
+      "Scenic": {
+        "rows": 16,
+        "min_year": 2001,
+        "max_year": 2009
+      },
+      "Symbol": {
+        "rows": 12,
+        "min_year": 2009,
+        "max_year": 2021
+      },
+      "Taliant": {
+        "rows": 15,
+        "min_year": 2024,
+        "max_year": 2026
+      },
+      "Twizy": {
+        "rows": 2,
+        "min_year": 2018,
+        "max_year": 2020
+      }
+    },
+    "Rolls Royce": {
+      "Spectre": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      }
+    },
+    "Saipa": {
+      "Pride": {
+        "rows": 5,
+        "min_year": 2009,
+        "max_year": 2014
+      },
+      "Pride Sedan": {
+        "rows": 5,
+        "min_year": 2009,
+        "max_year": 2009
+      },
+      "Pride sedan": {
+        "rows": 1,
+        "min_year": 2006,
+        "max_year": 2006
+      },
+      "Tiba": {
+        "rows": 9,
+        "min_year": 2009,
+        "max_year": 2014
+      },
+      "Tiipa": {
+        "rows": 2,
+        "min_year": 2014,
+        "max_year": 2014
+      }
+    },
+    "Seat": {
+      "124": {
+        "rows": 1,
+        "min_year": 1976,
+        "max_year": 1976
+      },
+      "131": {
+        "rows": 1,
+        "min_year": 1980,
+        "max_year": 1980
+      },
+      "133": {
+        "rows": 3,
+        "min_year": 1979,
+        "max_year": 1981
+      },
+      "ATECA": {
+        "rows": 7,
+        "min_year": 2018,
+        "max_year": 2026
+      },
+      "Altea": {
+        "rows": 2,
+        "min_year": 2011,
+        "max_year": 2011
+      },
+      "Arona": {
+        "rows": 12,
+        "min_year": 2019,
+        "max_year": 2025
+      },
+      "Ateca": {
+        "rows": 11,
+        "min_year": 2018,
+        "max_year": 2025
+      },
+      "Cordoba": {
+        "rows": 9,
+        "min_year": 1995,
+        "max_year": 2009
+      },
+      "Ibiza": {
+        "rows": 156,
+        "min_year": 1991,
+        "max_year": 2026
+      },
+      "Leon": {
+        "rows": 52,
+        "min_year": 2001,
+        "max_year": 2026
+      },
+      "Other": {
+        "rows": 1,
+        "min_year": 1999,
+        "max_year": 1999
+      },
+      "Tarraco": {
+        "rows": 18,
+        "min_year": 2021,
+        "max_year": 2024
+      },
+      "Toledo": {
+        "rows": 31,
+        "min_year": 1991,
+        "max_year": 2019
+      }
+    },
+    "Senova": {
+      "A1": {
+        "rows": 5,
+        "min_year": 2015,
+        "max_year": 2018
+      },
+      "Other": {
+        "rows": 1,
+        "min_year": 2018,
+        "max_year": 2018
+      },
+      "X25": {
+        "rows": 5,
+        "min_year": 2017,
+        "max_year": 2018
+      },
+      "X35": {
+        "rows": 3,
+        "min_year": 2018,
+        "max_year": 2018
+      }
+    },
+    "Shineray": {
+      "X30": {
+        "rows": 5,
+        "min_year": 2020,
+        "max_year": 2025
+      }
+    },
+    "Skoda": {
+      "Fabia": {
+        "rows": 34,
+        "min_year": 2001,
+        "max_year": 2018
+      },
+      "Fantasia": {
+        "rows": 45,
+        "min_year": 2007,
+        "max_year": 2013
+      },
+      "Favorit": {
+        "rows": 30,
+        "min_year": 1994,
+        "max_year": 1996
+      },
+      "Felecia": {
+        "rows": 100,
+        "min_year": 1994,
+        "max_year": 2000
+      },
+      "Felicia": {
+        "rows": 36,
+        "min_year": 1994,
+        "max_year": 2000
+      },
+      "Felicia Combi": {
+        "rows": 8,
+        "min_year": 1996,
+        "max_year": 1998
+      },
+      "Felicia combi": {
+        "rows": 9,
+        "min_year": 1996,
+        "max_year": 2001
+      },
+      "Foreman": {
+        "rows": 3,
+        "min_year": 1994,
+        "max_year": 1994
+      },
+      "Forman": {
+        "rows": 4,
+        "min_year": 1994,
+        "max_year": 1994
+      },
+      "KAMIQ": {
+        "rows": 7,
+        "min_year": 2021,
+        "max_year": 2023
+      },
+      "KAROQ": {
+        "rows": 6,
+        "min_year": 2020,
+        "max_year": 2022
+      },
+      "KODIAQ": {
+        "rows": 18,
+        "min_year": 2019,
+        "max_year": 2026
+      },
+      "Kamiq": {
+        "rows": 7,
+        "min_year": 2021,
+        "max_year": 2023
+      },
+      "Karoq": {
+        "rows": 6,
+        "min_year": 2019,
+        "max_year": 2023
+      },
+      "Kodiaq": {
+        "rows": 104,
+        "min_year": 1995,
+        "max_year": 2026
+      },
+      "Kushaq": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "Octavia": {
+        "rows": 221,
+        "min_year": 1995,
+        "max_year": 2026
+      },
+      "Octavia A4": {
+        "rows": 66,
+        "min_year": 1997,
+        "max_year": 2009
+      },
+      "Octavia A5": {
+        "rows": 33,
+        "min_year": 2005,
+        "max_year": 2011
+      },
+      "Octavia A7": {
+        "rows": 30,
+        "min_year": 2014,
+        "max_year": 2020
+      },
+      "Octavia A8": {
+        "rows": 25,
+        "min_year": 2021,
+        "max_year": 2024
+      },
+      "Rapid": {
+        "rows": 7,
+        "min_year": 2013,
+        "max_year": 2019
+      },
+      "Rapid Spaceback": {
+        "rows": 1,
+        "min_year": 2014,
+        "max_year": 2014
+      },
+      "Roomster": {
+        "rows": 2,
+        "min_year": 2008,
+        "max_year": 2009
+      },
+      "SCALA": {
+        "rows": 2,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "Scala": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "Superb": {
+        "rows": 62,
+        "min_year": 2010,
+        "max_year": 2026
+      },
+      "Yeti": {
+        "rows": 4,
+        "min_year": 2011,
+        "max_year": 2016
+      },
+      "favorite": {
+        "rows": 3,
+        "min_year": 1994,
+        "max_year": 1994
+      }
+    },
+    "Smart": {
+      "Other": {
+        "rows": 1,
+        "min_year": 2008,
+        "max_year": 2008
+      }
+    },
+    "Soueast": {
+      "Crystala": {
+        "rows": 1,
+        "min_year": 2006,
+        "max_year": 2006
+      },
+      "DX 8S": {
+        "rows": 2,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "DX3": {
+        "rows": 1,
+        "min_year": 2021,
+        "max_year": 2021
+      },
+      "DX8S COUPE": {
+        "rows": 2,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "S 05": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "S 07": {
+        "rows": 9,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "S 09": {
+        "rows": 3,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "S05": {
+        "rows": 3,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "S06": {
+        "rows": 3,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "V3": {
+        "rows": 2,
+        "min_year": 2006,
+        "max_year": 2015
+      },
+      "Veryca": {
+        "rows": 1,
+        "min_year": 2006,
+        "max_year": 2006
+      }
+    },
+    "Speranza": {
+      "A11": {
+        "rows": 4,
+        "min_year": 2005,
+        "max_year": 2012
+      },
+      "A113": {
+        "rows": 90,
+        "min_year": 2005,
+        "max_year": 2014
+      },
+      "A213": {
+        "rows": 15,
+        "min_year": 2008,
+        "max_year": 2009
+      },
+      "A516": {
+        "rows": 91,
+        "min_year": 2006,
+        "max_year": 2013
+      },
+      "A620": {
+        "rows": 18,
+        "min_year": 2006,
+        "max_year": 2010
+      },
+      "Envy": {
+        "rows": 9,
+        "min_year": 2015,
+        "max_year": 2020
+      },
+      "M11": {
+        "rows": 19,
+        "min_year": 2009,
+        "max_year": 2012
+      },
+      "M12": {
+        "rows": 10,
+        "min_year": 2011,
+        "max_year": 2014
+      },
+      "Marke": {
+        "rows": 1,
+        "min_year": 2004,
+        "max_year": 2004
+      },
+      "Tiggo": {
+        "rows": 36,
+        "min_year": 2009,
+        "max_year": 2026
+      }
+    },
+    "Ssang Yong": {
+      "Actyon": {
+        "rows": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "Other": {
+        "rows": 1,
+        "min_year": 1999,
+        "max_year": 1999
+      },
+      "Tivoli": {
+        "rows": 2,
+        "min_year": 2017,
+        "max_year": 2019
+      },
+      "Tivoli XLV": {
+        "rows": 2,
+        "min_year": 2019,
+        "max_year": 2019
+      },
+      "Torres": {
+        "rows": 2,
+        "min_year": 2023,
+        "max_year": 2023
+      }
+    },
+    "Subaru": {
+      "Forester": {
+        "rows": 2,
+        "min_year": 2004,
+        "max_year": 2009
+      },
+      "Impreza": {
+        "rows": 25,
+        "min_year": 2005,
+        "max_year": 2021
+      },
+      "Legacy": {
+        "rows": 2,
+        "min_year": 2008,
+        "max_year": 2009
+      },
+      "Other": {
+        "rows": 1,
+        "min_year": 1992,
+        "max_year": 1992
+      },
+      "XV": {
+        "rows": 28,
+        "min_year": 2014,
+        "max_year": 2022
+      }
+    },
+    "Suzuki": {
+      "APV": {
+        "rows": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "Alto": {
+        "rows": 68,
+        "min_year": 1998,
+        "max_year": 2022
+      },
+      "Baleno": {
+        "rows": 14,
+        "min_year": 2021,
+        "max_year": 2025
+      },
+      "Carry": {
+        "rows": 3,
+        "min_year": 2009,
+        "max_year": 2022
+      },
+      "Celerio": {
+        "rows": 11,
+        "min_year": 2010,
+        "max_year": 2023
+      },
+      "Ciaz": {
+        "rows": 27,
+        "min_year": 2015,
+        "max_year": 2025
+      },
+      "Dzire": {
+        "rows": 15,
+        "min_year": 2020,
+        "max_year": 2026
+      },
+      "Ertiga": {
+        "rows": 4,
+        "min_year": 2015,
+        "max_year": 2024
+      },
+      "Fronx": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "Grand Vitara": {
+        "rows": 11,
+        "min_year": 1997,
+        "max_year": 2024
+      },
+      "Grand vitara": {
+        "rows": 4,
+        "min_year": 2008,
+        "max_year": 2024
+      },
+      "Jimny": {
+        "rows": 2,
+        "min_year": 2000,
+        "max_year": 2024
+      },
+      "Maruti": {
+        "rows": 100,
+        "min_year": 1994,
+        "max_year": 2014
+      },
+      "Other": {
+        "rows": 4,
+        "min_year": 2008,
+        "max_year": 2023
+      },
+      "Pick up": {
+        "rows": 13,
+        "min_year": 1984,
+        "max_year": 2022
+      },
+      "Pickup": {
+        "rows": 2,
+        "min_year": 2010,
+        "max_year": 2017
+      },
+      "S Presso": {
+        "rows": 8,
+        "min_year": 2020,
+        "max_year": 2022
+      },
+      "S-Presso": {
+        "rows": 4,
+        "min_year": 2021,
+        "max_year": 2021
+      },
+      "SX4": {
+        "rows": 2,
+        "min_year": 2008,
+        "max_year": 2014
+      },
+      "Samurai": {
+        "rows": 1,
+        "min_year": 1994,
+        "max_year": 1994
+      },
+      "Spresso": {
+        "rows": 8,
+        "min_year": 2021,
+        "max_year": 2022
+      },
+      "SuperCarry": {
+        "rows": 3,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "Swift": {
+        "rows": 91,
+        "min_year": 1992,
+        "max_year": 2026
+      },
+      "Swift Dzire": {
+        "rows": 26,
+        "min_year": 2016,
+        "max_year": 2024
+      },
+      "Sx4": {
+        "rows": 3,
+        "min_year": 2009,
+        "max_year": 2017
+      },
+      "Van": {
+        "rows": 66,
+        "min_year": 1996,
+        "max_year": 2023
+      },
+      "Vitara": {
+        "rows": 26,
+        "min_year": 1997,
+        "max_year": 2023
+      }
+    },
+    "Tesla": {
+      "3 Model": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "Cybertruck": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "Model 3": {
+        "rows": 8,
+        "min_year": 2021,
+        "max_year": 2024
+      },
+      "Model S": {
+        "rows": 2,
+        "min_year": 2017,
+        "max_year": 2018
+      },
+      "Model X": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "Model Y": {
+        "rows": 8,
+        "min_year": 2021,
+        "max_year": 2026
+      }
+    },
+    "Toyota": {
+      "86": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "Auris": {
+        "rows": 5,
+        "min_year": 2013,
+        "max_year": 2017
+      },
+      "Avanza": {
+        "rows": 3,
+        "min_year": 2008,
+        "max_year": 2015
+      },
+      "Avensis": {
+        "rows": 3,
+        "min_year": 2005,
+        "max_year": 2007
+      },
+      "BZ3": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "Belta": {
+        "rows": 10,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "C-HR": {
+        "rows": 5,
+        "min_year": 2017,
+        "max_year": 2022
+      },
+      "Camry": {
+        "rows": 3,
+        "min_year": 1998,
+        "max_year": 2019
+      },
+      "Celica": {
+        "rows": 1,
+        "min_year": 2020,
+        "max_year": 2020
+      },
+      "Corolla": {
+        "rows": 379,
+        "min_year": 1980,
+        "max_year": 2026
+      },
+      "Corolla Cross": {
+        "rows": 1,
+        "min_year": 2010,
+        "max_year": 2010
+      },
+      "Corolla Hybrid": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "Corona": {
+        "rows": 12,
+        "min_year": 1982,
+        "max_year": 1998
+      },
+      "Cressida": {
+        "rows": 11,
+        "min_year": 1979,
+        "max_year": 1990
+      },
+      "Crown": {
+        "rows": 2,
+        "min_year": 1982,
+        "max_year": 1995
+      },
+      "Echo": {
+        "rows": 11,
+        "min_year": 2000,
+        "max_year": 2003
+      },
+      "Fortuner": {
+        "rows": 57,
+        "min_year": 2013,
+        "max_year": 2027
+      },
+      "GR Corolla": {
+        "rows": 2,
+        "min_year": 2013,
+        "max_year": 2020
+      },
+      "GR86": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "Hiace": {
+        "rows": 2,
+        "min_year": 1993,
+        "max_year": 1994
+      },
+      "Highlander": {
+        "rows": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "Hilux": {
+        "rows": 6,
+        "min_year": 1980,
+        "max_year": 2026
+      },
+      "Land Cruiser": {
+        "rows": 21,
+        "min_year": 1997,
+        "max_year": 2025
+      },
+      "Land Cruiser 70": {
+        "rows": 1,
+        "min_year": 1986,
+        "max_year": 1986
+      },
+      "Land cruiser": {
+        "rows": 10,
+        "min_year": 2006,
+        "max_year": 2025
+      },
+      "Other": {
+        "rows": 1,
+        "min_year": 2006,
+        "max_year": 2006
+      },
+      "Prado": {
+        "rows": 20,
+        "min_year": 2006,
+        "max_year": 2024
+      },
+      "Previa": {
+        "rows": 4,
+        "min_year": 2004,
+        "max_year": 2011
+      },
+      "Raize": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "Rav4": {
+        "rows": 1,
+        "min_year": 2014,
+        "max_year": 2014
+      },
+      "Rush": {
+        "rows": 19,
+        "min_year": 2017,
+        "max_year": 2023
+      },
+      "Sienna": {
+        "rows": 1,
+        "min_year": 2018,
+        "max_year": 2018
+      },
+      "Starlet": {
+        "rows": 1,
+        "min_year": 1994,
+        "max_year": 1994
+      },
+      "Tercel": {
+        "rows": 8,
+        "min_year": 1980,
+        "max_year": 1998
+      },
+      "Urban Cruiser": {
+        "rows": 3,
+        "min_year": 2024,
+        "max_year": 2026
+      },
+      "Yaris": {
+        "rows": 113,
+        "min_year": 2006,
+        "max_year": 2022
+      },
+      "bZ3X": {
+        "rows": 1,
+        "min_year": 2026,
+        "max_year": 2026
+      }
+    },
+    "Volkswagen": {
+      "Amarok": {
+        "rows": 1,
+        "min_year": 2011,
+        "max_year": 2011
+      },
+      "Beetle": {
+        "rows": 48,
+        "min_year": 1968,
+        "max_year": 2016
+      },
+      "Beetles": {
+        "rows": 4,
+        "min_year": 1970,
+        "max_year": 2005
+      },
+      "Bora": {
+        "rows": 16,
+        "min_year": 2000,
+        "max_year": 2004
+      },
+      "CC": {
+        "rows": 9,
+        "min_year": 1989,
+        "max_year": 2013
+      },
+      "Caddy": {
+        "rows": 1,
+        "min_year": 2020,
+        "max_year": 2020
+      },
+      "Caddy life": {
+        "rows": 1,
+        "min_year": 2020,
+        "max_year": 2020
+      },
+      "E Golf": {
+        "rows": 1,
+        "min_year": 1992,
+        "max_year": 1992
+      },
+      "Eos": {
+        "rows": 2,
+        "min_year": 2008,
+        "max_year": 2008
+      },
+      "Golf": {
+        "rows": 70,
+        "min_year": 1977,
+        "max_year": 2026
+      },
+      "Golf 2": {
+        "rows": 5,
+        "min_year": 1984,
+        "max_year": 1991
+      },
+      "Golf 4": {
+        "rows": 5,
+        "min_year": 2000,
+        "max_year": 2003
+      },
+      "Golf 5": {
+        "rows": 3,
+        "min_year": 2005,
+        "max_year": 2009
+      },
+      "Golf 6": {
+        "rows": 6,
+        "min_year": 2010,
+        "max_year": 2022
+      },
+      "Golf 7": {
+        "rows": 12,
+        "min_year": 2014,
+        "max_year": 2019
+      },
+      "Golf R": {
+        "rows": 2,
+        "min_year": 2014,
+        "max_year": 2014
+      },
+      "ID 4": {
+        "rows": 8,
+        "min_year": 2021,
+        "max_year": 2024
+      },
+      "ID 6": {
+        "rows": 4,
+        "min_year": 2022,
+        "max_year": 2023
+      },
+      "ID Unyx": {
+        "rows": 2,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "ID. UNYX": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "ID.4": {
+        "rows": 2,
+        "min_year": 2022,
+        "max_year": 2024
+      },
+      "ID.4 Crozz": {
+        "rows": 8,
+        "min_year": 2021,
+        "max_year": 2024
+      },
+      "ID.6 Crozz": {
+        "rows": 3,
+        "min_year": 2022,
+        "max_year": 2023
+      },
+      "ID3": {
+        "rows": 1,
+        "min_year": 2022,
+        "max_year": 2022
+      },
+      "ID4": {
+        "rows": 8,
+        "min_year": 2022,
+        "max_year": 2024
+      },
+      "ID6": {
+        "rows": 13,
+        "min_year": 2022,
+        "max_year": 2024
+      },
+      "ID7": {
+        "rows": 2,
+        "min_year": 2023,
+        "max_year": 2023
+      },
+      "Jetta": {
+        "rows": 56,
+        "min_year": 1990,
+        "max_year": 2023
+      },
+      "New Beetles": {
+        "rows": 1,
+        "min_year": 2002,
+        "max_year": 2002
+      },
+      "Other": {
+        "rows": 1,
+        "min_year": 2008,
+        "max_year": 2008
+      },
+      "Parati": {
+        "rows": 10,
+        "min_year": 2004,
+        "max_year": 2006
+      },
+      "Passat": {
+        "rows": 154,
+        "min_year": 1997,
+        "max_year": 2023
+      },
+      "Passat CC": {
+        "rows": 1,
+        "min_year": 2013,
+        "max_year": 2013
+      },
+      "Pointer": {
+        "rows": 35,
+        "min_year": 2001,
+        "max_year": 2011
+      },
+      "Polo": {
+        "rows": 90,
+        "min_year": 1989,
+        "max_year": 2014
+      },
+      "Scirocco": {
+        "rows": 6,
+        "min_year": 2010,
+        "max_year": 2013
+      },
+      "Souran": {
+        "rows": 3,
+        "min_year": 2007,
+        "max_year": 2009
+      },
+      "Suran": {
+        "rows": 10,
+        "min_year": 2007,
+        "max_year": 2009
+      },
+      "T-Roc": {
+        "rows": 5,
+        "min_year": 2022,
+        "max_year": 2024
+      },
+      "Tayron": {
+        "rows": 10,
+        "min_year": 2026,
+        "max_year": 2026
+      },
+      "Teramont": {
+        "rows": 2,
+        "min_year": 2023,
+        "max_year": 2024
+      },
+      "Tiguan": {
+        "rows": 133,
+        "min_year": 2010,
+        "max_year": 2026
+      },
+      "Touareg": {
+        "rows": 3,
+        "min_year": 2006,
+        "max_year": 2025
+      },
+      "id7": {
+        "rows": 1,
+        "min_year": 2023,
+        "max_year": 2023
+      }
+    },
+    "Volvo": {
+      "240": {
+        "rows": 3,
+        "min_year": 1981,
+        "max_year": 1987
+      },
+      "460": {
+        "rows": 2,
+        "min_year": 1994,
+        "max_year": 1994
+      },
+      "740": {
+        "rows": 1,
+        "min_year": 1990,
+        "max_year": 1990
+      },
+      "940": {
+        "rows": 3,
+        "min_year": 1993,
+        "max_year": 1997
+      },
+      "S60": {
+        "rows": 3,
+        "min_year": 2012,
+        "max_year": 2015
+      },
+      "S90": {
+        "rows": 2,
+        "min_year": 2017,
+        "max_year": 2017
+      },
+      "XC 40": {
+        "rows": 6,
+        "min_year": 2020,
+        "max_year": 2026
+      },
+      "XC 60": {
+        "rows": 10,
+        "min_year": 2016,
+        "max_year": 2026
+      },
+      "XC 90": {
+        "rows": 6,
+        "min_year": 2017,
+        "max_year": 2026
+      },
+      "XC40": {
+        "rows": 2,
+        "min_year": 2022,
+        "max_year": 2025
+      },
+      "XC60": {
+        "rows": 11,
+        "min_year": 2017,
+        "max_year": 2026
+      },
+      "XC90": {
+        "rows": 10,
+        "min_year": 2016,
+        "max_year": 2025
+      },
+      "s60": {
+        "rows": 8,
+        "min_year": 2014,
+        "max_year": 2018
+      },
+      "s80": {
+        "rows": 1,
+        "min_year": 2011,
+        "max_year": 2011
+      }
+    },
+    "XPeng": {
+      "G9": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "P7": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      }
+    },
+    "Xiaomi": {
+      "SU7": {
+        "rows": 4,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "YU7": {
+        "rows": 6,
+        "min_year": 2025,
+        "max_year": 2025
+      }
+    },
+    "Zeekr": {
+      "001": {
+        "rows": 5,
+        "min_year": 2023,
+        "max_year": 2026
+      },
+      "007": {
+        "rows": 1,
+        "min_year": 2025,
+        "max_year": 2025
+      },
+      "009": {
+        "rows": 1,
+        "min_year": 2024,
+        "max_year": 2024
+      },
+      "7X": {
+        "rows": 3,
+        "min_year": 2025,
+        "max_year": 2025
+      }
+    },
+    "Zotye": {
+      "Explosion": {
+        "rows": 11,
+        "min_year": 2007,
+        "max_year": 2010
+      },
+      "T200": {
+        "rows": 1,
+        "min_year": 2013,
+        "max_year": 2013
+      },
+      "T500": {
+        "rows": 2,
+        "min_year": 2019,
+        "max_year": 2019
+      },
+      "T600": {
+        "rows": 6,
+        "min_year": 2018,
+        "max_year": 2019
+      },
+      "Xplosion": {
+        "rows": 4,
+        "min_year": 2007,
+        "max_year": 2012
+      },
+      "Z100": {
+        "rows": 1,
+        "min_year": 2020,
+        "max_year": 2020
+      },
+      "sr7": {
+        "rows": 1,
+        "min_year": 2019,
+        "max_year": 2019
+      }
+    }
+  },
+  "categories": {
+    "transmission": [
+      "Automatic",
+      "Manual"
+    ],
+    "fuel_type": [
+      "Benzine",
+      "Diesel",
+      "Electric",
+      "Hybrid",
+      "Natural Gas"
+    ],
+    "body_type": [
+      "4X4",
+      "Convertible",
+      "Estate",
+      "Hatchback",
+      "MPV",
+      "Pickup",
+      "SUV",
+      "Sedan",
+      "Sports / Coupe",
+      "Van / Bus"
+    ],
+    "exterior_color": [
+      "Baby Blue",
+      "Beige",
+      "Black",
+      "Blue- Navy Blue",
+      "Bronze",
+      "Brown",
+      "Burgundy",
+      "Champagne",
+      "Dark Grey",
+      "Gold",
+      "Gray",
+      "Green",
+      "Maroon",
+      "Orange",
+      "Other Color",
+      "Purple",
+      "Red",
+      "Silver",
+      "Turquoise",
+      "White",
+      "Yellow"
+    ]
+  },
+  "ranges": {
+    "year": {
+      "min": 1951.0,
+      "max": 2027.0,
+      "median": 2016.0
+    },
+    "kilometers": {
+      "min": 1.0,
+      "max": 2000000.0,
+      "median": 129000.0
+    }
+  }
+}

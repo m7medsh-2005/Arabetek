@@ -4,7 +4,7 @@
 
 ## التشغيل السريع على Windows
 
-لو جهّزت البيئة والموديل بالفعل، نفّذ الأمر ده من مجلد المشروع في PowerShell. لو حمّلت المشروع من GitHub لأول مرة، ابدأ بخطوات التثبيت الجديد بالأسفل.
+من مجلد المشروع في PowerShell، بعد تثبيت الحزم في البيئة المحلية:
 
 ```powershell
 & '.\.venv\Scripts\python.exe' -m streamlit run app.py
@@ -45,12 +45,11 @@ members = ["اسم عضو الفريق"]
 
 ## تثبيت جديد
 
-استخدم Python 3.11 أو 3.12 أو 3.13. تم اختبار المشروع على Python 3.12.14. المستودع يحتوي على السورس، وأمر `all` ينزّل بيانات التدريب من Kaggle ويجهّز ملفات الموديل والتقارير محليًا.
+استخدم Python 3.11 أو 3.12 أو 3.13. تم اختبار المشروع على Python 3.12.14. المستودع فيه الموديل الجاهز. لو ملفات البيانات المحلية غايبة، التطبيق ينزّل الإصدار المطابق من Kaggle عند التشغيل ويجهّز البيانات في الذاكرة.
 
 ```powershell
 python -m venv .venv
 & '.\.venv\Scripts\python.exe' -m pip install -e '.[dev,notebook]'
-& '.\.venv\Scripts\python.exe' -m car_price.cli all
 & '.\.venv\Scripts\python.exe' -m streamlit run app.py
 ```
 

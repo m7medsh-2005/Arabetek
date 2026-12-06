@@ -1,0 +1,138 @@
+{
+  "best_model": "XGBoost (log price)",
+  "selection": "Lowest mean 3-fold GroupKFold MAE on training only",
+  "quick_mode": false,
+  "folds": 3,
+  "seed": 42,
+  "trained_at_utc": "2026-12-05T21:31:21.766773+00:00",
+  "split_rows": {
+    "train": 20003,
+    "validation": 4944,
+    "calibration": 3309,
+    "test": 4943
+  },
+  "split_groups": {
+    "train": 17855,
+    "validation": 4464,
+    "calibration": 2977,
+    "test": 4464
+  },
+  "final_fit_rows": 24947,
+  "features": [
+    "year",
+    "kilometers",
+    "make",
+    "model",
+    "transmission",
+    "fuel_type",
+    "body_type",
+    "exterior_color",
+    "make_model"
+  ],
+  "test_metrics": {
+    "mae_egp": 204764.6046603151,
+    "rmse_egp": 628350.3774078354,
+    "r2": 0.8404305635256268,
+    "mape_pct": 16.640217059419886,
+    "within_20pct": 73.1741857171758,
+    "interval_coverage_pct": 91.64475015172971,
+    "median_interval_width_egp": 493285.08636973635,
+    "mae_reduction_vs_baseline_pct": 75.06190670905447
+  },
+  "baseline_test_metrics": {
+    "mae_egp": 821091.6619461866,
+    "rmse_egp": 1648782.8522979354,
+    "r2": -0.09868418940147294,
+    "mape_pct": 120.61970883933387,
+    "within_20pct": 18.045721221930002
+  },
+  "calibration": {
+    "nominal_coverage": 0.9,
+    "log_residual_quantile": 0.3708331922488437,
+    "rows": 3309,
+    "method": "Finite-sample row residual quantile on separate calibration partition",
+    "limitation": "Approximate under grouped/correlated listings and market shift; no per-car coverage guarantee."
+  },
+  "versions": {
+    "python": "3.12.14",
+    "sklearn": "1.7.2",
+    "xgboost": "3.1.2",
+    "pandas": "2.3.3"
+  },
+  "data_quality": {
+    "raw_rows": 35394,
+    "raw_columns": [
+      "listing_id",
+      "url",
+      "make",
+      "model",
+      "year",
+      "kilometers",
+      "price",
+      "transmission",
+      "fuel_type",
+      "body_type",
+      "exterior_color",
+      "condition",
+      "payment_options",
+      "source",
+      "age"
+    ],
+    "as_of_year": 2026,
+    "exact_duplicate_rows": 0,
+    "removals": {
+      "not_explicitly_used": 2195,
+      "invalid_target": 0,
+      "missing_or_invalid_year": 0,
+      "missing_make_or_model": 0,
+      "duplicate_listing": 0
+    },
+    "unknown_or_missing_counts": {
+      "year": 0,
+      "kilometers": 0,
+      "make": 0,
+      "model": 0,
+      "transmission": 0,
+      "fuel_type": 0,
+      "body_type": 16448,
+      "exterior_color": 16393
+    },
+    "numeric_parse_failures": {
+      "year": 0,
+      "kilometers": 0,
+      "price": 0
+    },
+    "age_reference_years": {
+      "2027": 35394
+    },
+    "negative_kilometers_set_missing": 0,
+    "review_flags": {
+      "flag_price_below_50000": 173,
+      "flag_price_iqr": 3395,
+      "flag_high_kilometers": 5
+    },
+    "clean_rows": 33199,
+    "same_spec_extra_rows": 3439,
+    "quality_score": {
+      "observed_score": 95.9,
+      "completeness_clean_features": 87.7,
+      "consistency_raw_numeric": 100.0,
+      "validity_raw_price_year": 100.0,
+      "uniqueness_listing_keys": 100.0,
+      "timeliness": null,
+      "assessed_weight": 0.9,
+      "method": "Project diagnostic; observed weights normalized. Not a production-readiness certification."
+    }
+  },
+  "limitations": [
+    "Asking prices, not completed transaction prices.",
+    "Collection date unverified; supplied age is based on 2027.",
+    "No physical inspection, engine capacity, trim or accident history in the selected features.",
+    "Groups are a proxy for similar adverts, not verified vehicle identities.",
+    "Positive anomalous prices are retained and flagged; labels may contain down payments."
+  ],
+  "runtime_dataset": {
+    "version": 1,
+    "sha256": "ae8f0560d448fcc97214839ffa600c1c95e1911807b0dd366540ec98a8c63a42"
+  }
+}

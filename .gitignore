@@ -7,8 +7,15 @@ __pycache__/
 .env
 .env.*
 /data/
-/models/
-/reports/
+/models/*
+!/models/best_model.joblib
+!/models/catalog.json
+!/models/metadata.json
+/reports/*
+!/reports/model_comparison.csv
+!/reports/figures/
+/reports/figures/*
+!/reports/figures/feature_importance.png
 /output/
 /.playwright-cli/
 *.sqlite3
